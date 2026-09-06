@@ -1,0 +1,206 @@
+RESUMEN NUMÉRICO DEL OBJETIVO 1
+================================
+
+NODO DE ESTUDIO
+---------------
+Longitud: -73.0°
+Latitud:  -33.0°
+
+ESCENARIOS
+----------
+Historical: 1985-2004
+Mid RCP8.5:  2026-2045
+End RCP8.5:  2081-2100
+
+Nota:
+Para HadGEM2-ES, los períodos futuros disponibles de Hm0
+terminan en 2044 y 2099 respectivamente.
+
+
+1. Hm0
+======
+
+La síntesis de Hm0 utiliza seis modelos climáticos.
+
+Historical:
+- Media multimodelo: 2.6083 m
+- Mediana multimodelo: 2.5302 m
+- P95: 3.9188 m
+- P99: 4.5924 m
+- Registros Hm0 > 4 m: 4.1853 %
+- Registros Hm0 > 5 m: 0.3611 %
+
+Mid RCP8.5:
+- Media multimodelo: 2.6114 m
+- Mediana multimodelo: 2.5319 m
+- P95: 3.9255 m
+- P99: 4.6031 m
+- Cambio de media respecto a Historical:
+  0.122 %
+- Cambio de P95 respecto a Historical:
+  0.170 %
+- Cambio de P99 respecto a Historical:
+  0.233 %
+
+End RCP8.5:
+- Media multimodelo: 2.5662 m
+- Mediana multimodelo: 2.5011 m
+- P95: 3.7615 m
+- P99: 4.3724 m
+- Cambio de media respecto a Historical:
+  -1.614 %
+- Cambio de mediana respecto a Historical:
+  -1.151 %
+- Cambio de P95 respecto a Historical:
+  -4.015 %
+- Cambio de P99 respecto a Historical:
+  -4.792 %
+- Registros Hm0 > 4 m: 2.7026 %
+- Registros Hm0 > 5 m: 0.1640 %
+- Cambio relativo de registros > 4 m:
+  -35.427 %
+- Cambio relativo de registros > 5 m:
+  -54.568 %
+
+Interpretación descriptiva:
+La distribución de Hm0 presenta cambios reducidos entre el
+período Historical y Mid RCP8.5. En End RCP8.5 aparece una
+reducción más clara, cuya magnitud aumenta hacia la cola
+superior de la distribución.
+
+
+2. WINDSPEED
+============
+
+La síntesis de windspeed utiliza cinco modelos climáticos.
+
+Historical:
+- Media multimodelo: 7.5045
+- Mediana multimodelo: 7.5787
+- P95: 12.9816
+- P99: 14.8838
+
+Mid RCP8.5:
+- Media multimodelo: 7.5184
+- Mediana multimodelo: 7.6216
+- P95: 12.8576
+- P99: 14.7843
+- Cambio de media respecto a Historical:
+  0.186 %
+- Cambio de P95:
+  -0.955 %
+- Cambio de P99:
+  -0.668 %
+
+End RCP8.5:
+- Media multimodelo: 7.5365
+- Mediana multimodelo: 7.6818
+- P95: 12.6506
+- P99: 14.3698
+- Cambio de media respecto a Historical:
+  0.426 %
+- Cambio de mediana respecto a Historical:
+  1.361 %
+- Cambio de P95:
+  -2.549 %
+- Cambio de P99:
+  -3.453 %
+
+Interpretación descriptiva:
+La zona central de la distribución de windspeed permanece
+relativamente estable y presenta un ligero aumento, mientras
+los percentiles superiores disminuyen hacia End RCP8.5.
+La magnitud de la respuesta varía entre modelos.
+
+
+3. WINDDIR
+==========
+
+Historical:
+- Dirección media circular:
+  205.58°
+- R interno promedio:
+  0.6250
+- Desviación circular promedio:
+  55.51°
+- Sector angular S:
+  53.25 %
+- Sector angular SW:
+  19.38 %
+- Sectores S + SW:
+  72.63 %
+
+Mid RCP8.5:
+- Dirección media circular:
+  204.55°
+- R interno promedio:
+  0.6597
+- Desviación circular promedio:
+  52.17°
+- Sectores S + SW:
+  74.97 %
+
+End RCP8.5:
+- Dirección media circular:
+  203.15°
+- Cambio angular respecto a Historical:
+  -2.42°
+- R interno promedio:
+  0.7297
+- Desviación circular promedio:
+  45.25°
+- Sector angular S:
+  57.23 %
+- Sector angular SW:
+  22.24 %
+- Sectores S + SW:
+  79.47 %
+- Cambio S + SW respecto a Historical:
+  6.84
+  puntos porcentuales
+
+Interpretación descriptiva:
+La orientación media circular cambia poco entre escenarios,
+pero la distribución direccional se vuelve más concentrada
+hacia End RCP8.5.
+
+Esto se evidencia mediante:
+- aumento de R;
+- disminución de la desviación circular;
+- aumento de la proporción de registros en los sectores
+  angulares S y SW.
+
+
+ADVERTENCIA SOBRE WINDDIR
+=========================
+
+Los sectores N, NE, E, SE, S, SW, W y NW describen únicamente
+la orientación angular contenida en la variable winddir.
+
+Antes de afirmar que el viento "proviene de" o "se dirige hacia"
+estos sectores se debe verificar la convención utilizada por
+la fuente original de datos.
+
+
+CONCLUSIÓN GENERAL DEL OBJETIVO 1
+=================================
+
+Los resultados muestran que el escenario Mid RCP8.5 mantiene,
+en términos generales, características similares al período
+Historical tanto para Hm0 como para windspeed.
+
+En End RCP8.5 se observa una modificación más clara de las
+distribuciones. Para Hm0, la reducción es más pronunciada en
+los percentiles y niveles de excedencia asociados a la cola
+superior. Para windspeed, las medidas centrales permanecen
+relativamente estables mientras los percentiles superiores
+disminuyen.
+
+En términos direccionales, winddir presenta una mayor
+concentración angular hacia End RCP8.5, con un incremento de
+la participación conjunta de los sectores S y SW.
+
+Todos estos resultados corresponden a una caracterización
+estadística descriptiva y empírica. No representan todavía
+pruebas de significancia estadística, ajustes probabilísticos
+ni estimaciones de períodos de retorno.

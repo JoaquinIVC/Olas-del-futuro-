@@ -1,0 +1,8 @@
+Archivo,Tipo,Descripcion
+08_histogramas_hm0_por_modelo.png,Histograma,Comparación de la densidad empírica de Hm0 entre escenarios para cada modelo.
+08_ecdf_hm0_por_modelo.png,ECDF,Comparación de la distribución empírica acumulada entre escenarios para cada modelo.
+08_boxplots_hm0_por_modelo.png,Boxplot,Comparación de mediana y dispersión de Hm0 entre escenarios.
+08_percentiles_multimodelo_hm0.png,Percentiles,"Evolución multimodelo de P50, P95 y P99 entre escenarios."
+08_ecdf_multimodelo_Historical.png,ECDF multimodelo,Comparación de los seis modelos dentro de un mismo escenario.
+08_ecdf_multimodelo_Mid_RCP8_5.png,ECDF multimodelo,Comparación de los seis modelos dentro de un mismo escenario.
+08_ecdf_multimodelo_End_RCP8_5.png,ECDF multimodelo,Comparación de los seis modelos dentro de un mismo escenario.

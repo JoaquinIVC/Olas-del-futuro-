@@ -1,0 +1,5 @@
+Variable,Comparacion,N_modelos,Delta_Media_pct,Delta_Mediana_pct,Delta_P90_pct,Delta_P95_pct,Delta_P99_pct,Cambio_excedencia_4m_pct,Cambio_excedencia_5m_pct
+Hm0,Mid vs Historical,6,0.121583,0.066476,0.162404,0.170368,0.232742,1.109273,-4.831928
+Hm0,End vs Historical,6,-1.614354,-1.151366,-3.297901,-4.014603,-4.791613,-35.42698,-54.56788
+windspeed,Mid vs Historical,5,0.186056,0.565111,-0.603224,-0.955154,-0.6682,,
+windspeed,End vs Historical,5,0.426112,1.360589,-1.929158,-2.549298,-3.453465,,

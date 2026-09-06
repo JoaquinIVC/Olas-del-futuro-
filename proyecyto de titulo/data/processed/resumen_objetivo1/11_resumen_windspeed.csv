@@ -1,0 +1,4 @@
+Escenario,N_modelos,Media_windspeed,Mediana_windspeed,Desv_est_windspeed,P90_windspeed,P95_windspeed,P99_windspeed,Max_windspeed_promedio_modelos
+Historical,5,7.504481,7.578731,3.356208,11.878251,12.981553,14.883765,21.220552
+Mid RCP8.5,5,7.518444,7.621555,3.304366,11.8066,12.857558,14.784315,21.561082
+End RCP8.5,5,7.536459,7.681841,3.191197,11.649116,12.650619,14.369766,20.42248

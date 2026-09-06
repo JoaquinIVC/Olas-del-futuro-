@@ -1,0 +1,4 @@
+Escenario,N_modelos,Direccion_media_circular_deg,R_direccion_entre_modelos,R_interno_promedio,Desv_circular_promedio_deg,Sector_N_pct,Sector_S_pct,Sector_SW_pct,Sector_NW_pct,Sector_S_SW_pct,Cambio_direccion_vs_Historical_deg,Cambio_S_SW_vs_Historical_puntos_pct
+Historical,5,205.577771,0.994274,0.624996,55.510553,6.986311,53.249144,19.380561,8.687543,72.629706,0.0,0.0
+Mid RCP8.5,5,204.553904,0.995306,0.65973,52.16822,5.751198,54.800479,20.170773,8.028747,74.971253,-1.023867,2.341547
+End RCP8.5,5,203.153895,0.996212,0.729664,45.251723,3.668538,57.233023,22.235419,6.637801,79.468442,-2.423876,6.838736
