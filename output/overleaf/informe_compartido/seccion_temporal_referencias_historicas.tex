@@ -1,0 +1,41 @@
+\subsection{Persistencia y variación anual y mensual de los estados históricos}
+\label{sec:temporal_historico}
+
+El código 44 reconstruyó períodos continuos y frecuencias anuales y mensuales en las tres mallas. Las comparaciones de escenarios dentro de cada modelo usan su SOM Historical propio; los resúmenes de un mismo número de nodo entre modelos usan la referencia Historical común.
+
+En la referencia común $10\times10$ se identificaron 390.792 períodos de permanencia en un nodo: 129.676 en Historical, 129.987 en Mid y 131.129 en End. La definición de período y duración se presentó en la Sección~\ref{sec:diseno_climatico}. La Tabla~\ref{tab:temporal44} muestra cómo se relacionan los cambios de frecuencia con el número de períodos y su duración media en tres nodos.
+
+\begin{table}[H]
+\centering
+\caption{Cambios End menos Historical en la referencia Historical común $10\times10$. Cada valor es la media de cinco diferencias calculadas por modelo. Entre paréntesis se indica el número de modelos que comparte el signo de la media; pp significa puntos porcentuales.}
+\label{tab:temporal44}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+Nodo & Frecuencia (pp) & Períodos/año & Duración media (h)\\
+\midrule
+28 & $+0,696$ (5/5) & $+6,90$ (5/5) & $+0,393$ (5/5)\\
+71 & $-0,919$ (5/5) & $-8,02$ (5/5) & $-0,802$ (5/5)\\
+91 & $-1,256$ (5/5) & $-5,58$ (5/5) & $-2,968$ (4/5)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El aumento del nodo 28 en End se acompaña de más períodos y de una duración media ligeramente mayor en los cinco modelos. El descenso del nodo 71 combina menos períodos con menor duración media, también en los cinco modelos. En el nodo 91 disminuyen la frecuencia y el número de períodos en los cinco modelos, pero la duración media desciende solo en cuatro; por ello no se debe inferir el mecanismo de un nodo a partir del signo de frecuencia únicamente. En Mid, el nodo 91 ya pierde $0,581$ pp y el 71 pierde $0,281$ pp, ambos con acuerdo 5/5, mientras el 28 gana $0,119$ pp con acuerdo 4/5.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{44_frecuencia_anual_seleccionados_10x10.png}
+\caption{Frecuencia anual de los nodos históricos 28, 91 y 71 para los tres escenarios en la referencia común $10\times10$. Las líneas finas representan los cinco modelos y la línea gruesa su media de igual peso. Cada columna cubre los veinte años calendario de su escenario; la variación entre años es descriptiva.}
+\label{fig:anual44}
+\end{figure}
+
+La variación entre años y modelos visible en la Figura~\ref{fig:anual44} impide concluir, solo a partir de las medias entre ventanas, que cada cambio por nodo supere la variabilidad interna.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth]{44_ciclo_mensual_seleccionados_10x10.png}
+\caption{Ciclo mensual de la frecuencia de los nodos históricos 28, 91 y 71 en la referencia común $10\times10$. Cada línea es la media de cinco modelos y cada banda muestra el rango entre ellos, no un intervalo de confianza. Las frecuencias de cada mes agrupan los veinte años de la ventana correspondiente.}
+\label{fig:mensual44}
+\end{figure}
+
+La reducción del nodo 91 en End se concentra en el invierno austral: junio $-3,592$ pp, julio $-3,279$ pp y agosto $-2,903$ pp respecto de Historical, con disminución en los cinco modelos en cada mes. El nodo 28 aumenta en mayo $+0,940$ pp, junio $+0,454$ pp y julio $+0,677$ pp, también con acuerdo 5/5 en esos meses. Estas cifras describen redistribución estacional de estados SOM; no asignan intensidad, causalidad ni significancia estadística.

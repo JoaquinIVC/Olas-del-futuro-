@@ -1,0 +1,13 @@
+ENTRENAMIENTO SOM
+
+Registros: 58439
+Variables matemáticas: 7
+Malla: 7 x 7
+Nodos: 49
+Épocas: 3
+Actualizaciones: 175317
+Sigma inicial: 2.0
+Learning rate inicial: 0.5
+Error de cuantización: 1.442397003747715
+Nodos ocupados: 49
+Nodos vacíos: 0

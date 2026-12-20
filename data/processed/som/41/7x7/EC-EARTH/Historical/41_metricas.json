@@ -1,0 +1,12 @@
+{
+  "model": "EC-EARTH",
+  "scenario": "Historical",
+  "grid": "7x7",
+  "n_records": 58439,
+  "qe": 1.429765796876085,
+  "te": 0.06136313078594774,
+  "occupied_nodes": 49,
+  "max_occupation_pct": 3.756053320556478,
+  "elapsed_seconds": 2.096107299992582,
+  "weights_sha256": "75d696111c4c6b7649fa5f08660a8922c9f390cfc5b1cc222aba9b3ea87f733e"
+}

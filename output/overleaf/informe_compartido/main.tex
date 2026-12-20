@@ -1,0 +1,540 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+% Compatibilidad de los apellidos Unicode de Biber al compilar con XeTeX.
+\usepackage{iftex}
+\ifXeTeX
+\usepackage{newunicodechar}
+\newunicodechar{ć}{\'{c}}
+\newunicodechar{č}{\v{c}}
+\fi
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{pdflscape}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=authoryear,maxcitenames=2,maxbibnames=20]{biblatex}
+\addbibresource{references.bib}
+
+\geometry{top=2.4cm,bottom=2.4cm,left=2.6cm,right=2.6cm}
+\graphicspath{{figuras/}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\onehalfspacing
+\sisetup{output-decimal-marker={,}}
+\definecolor{azul}{RGB}{28,74,120}
+\definecolor{azulclaro}{RGB}{235,243,250}
+\definecolor{gris}{RGB}{90,90,90}
+\hypersetup{colorlinks=true,linkcolor=azul,urlcolor=azul,citecolor=azul,pdftitle={Informe de avance - SOM Valparaiso - octubre 2026}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{Z}{>{\raggedright\arraybackslash}p{0.23\textwidth}}
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\vspace*{2.2cm}
+{\Large\textcolor{azul}{\textbf{INFORME DE AVANCE}}\par}
+\vspace{0.55cm}
+{\LARGE\bfseries Clasificación SOM y cambios proyectados del clima de oleaje y viento\par}
+\vspace{0.8cm}
+{\Large Clasificación multivariada del clima de oleaje y viento en Valparaíso\par}
+\vspace{1.4cm}
+\begin{tcolorbox}[colback=azulclaro,colframe=azul,width=0.9\textwidth,arc=2mm]
+\centering
+\textbf{Alcance del informe:} conservar el cierre metodológico del Hito 1 e incorporar la comparación climática, el acuerdo multimodelo, la interpretación física, la persistencia y la variación anual y mensual de los estados SOM.
+\end{tcolorbox}
+\vfill
+{\large Proyecto de título -- Región de Valparaíso\par}
+\vspace{0.3cm}
+{\large Documento metodológico preparado para Overleaf\par}
+\vspace{0.3cm}
+{\large 26 de octubre de 2026\par}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+\tableofcontents
+\clearpage
+
+\section*{Resumen ejecutivo}
+\addcontentsline{toc}{section}{Resumen ejecutivo}
+Este informe estudia la distribución de estados conjuntos de oleaje y viento en un punto offshore de Valparaíso y sus cambios de frecuencia entre Historical (1985--2004), Mid RCP8.5 (2026--2045) y End RCP8.5 (2081--2100), según cinco modelos climáticos.
+
+La base contiene 876.560 registros cada tres horas; se utilizaron 876.551 tras excluir nueve con Hm0 faltante. Las direcciones se representaron mediante seno y coseno y sus componentes estandarizadas se ponderaron por $1/\sqrt{2}$. En el análisis climático, el escalado y el PCA se ajustaron solo con Historical. Ocho componentes conservaron el 96,474\,\% de la varianza histórica del espacio preprocesado; Mid y End se proyectaron con esa misma transformación.
+
+Se entrenaron SOM independientes para cada combinación de modelo y escenario en mallas $5\times5$, $7\times7$ y $10\times10$, además de una referencia común con los cinco Historical por malla. Para comparar la frecuencia de los mismos estados, Mid y End se asignaron a referencias Historical fijas. Entre las tres mallas ensayadas, $10\times10$ presentó el menor error de cuantización en las quince combinaciones y el menor error topográfico en doce.
+
+En la referencia Historical común $10\times10$, la frecuencia media del nodo 28 aumenta 0,696 puntos porcentuales entre Historical y End, mientras la del nodo 91 disminuye 1,256 puntos; los cinco modelos coinciden en ambos signos. Los valores Hm0 de los estados que más ganan y pierden frecuencia se solapan. Por ello, el resultado describe una redistribución de estados multivariados y no un aumento uniforme de la altura de ola.
+
+En End, el nodo 28 gana períodos y duración media, mientras el nodo 71 pierde ambas medidas. El nodo 91 pierde frecuencia y períodos en los cinco modelos, con una reducción especialmente marcada en invierno. La variación anual y la dispersión entre modelos se describen sin atribuir significancia estadística a cada nodo.
+
+En las tres mallas y los cinco modelos, End presenta mayor redistribución de frecuencias respecto de Historical que Mid. El orden se mantiene al remuestrear años completos con bloques de uno, dos y tres años. La magnitud depende de la resolución de la malla; la duración media global cambia poco y no muestra el mismo acuerdo. Los intervalos del remuestreo describen sensibilidad temporal condicionada a las simulaciones y mapas utilizados, sin cubrir toda la incertidumbre climática. Los análisis anteriores con un SOM entrenado sobre todos los escenarios se conservan en anexos como antecedente exploratorio.
+
+En una prueba adicional, las tres inicializaciones alternativas ensayadas por malla conservaron el orden End mayor que Mid. Al alinear las cuadrículas por rotación o reflexión, los nueve entrenamientos reprodujeron los prototipos finales de sus respectivas referencias Historical.
+
+\section{Introducción}
+\subsection{Antecedentes y motivación}
+Para orientar la presentación del SOM se revisaron diez trabajos sobre oleaje, corrientes costeras, temperatura superficial y viento. De ellos se tomó una secuencia de exposición: describir los datos y el preprocesamiento, justificar la malla, interpretar los prototipos y después analizar frecuencia y persistencia. Las transiciones y los extremos requieren estudios específicos que aún no forman parte de este informe.
+
+El referente de mayor similitud con este proyecto es \textcite{camus2011multivariate}, porque aplica SOM a series temporales multivariadas de estados de mar en un punto particular, incluyendo combinaciones de oleaje y viento. Otros trabajos permiten comprobar que la representación en una malla bidimensional de prototipos, la lectura física de nodos vecinos y el estudio temporal posterior son prácticas habituales en oceanografía y meteorología \parencite{liu2005,liu2007,mihanovic2011,naegele2025}.
+
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.21\textwidth}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.23\textwidth}@{}}
+\caption{Diez ejemplos revisados y criterio que aportan a esta entrega.}\label{tab:referentes}\\
+\toprule
+\textbf{Referencia} & \textbf{Aplicación} & \textbf{Cómo presenta el SOM} & \textbf{Qué se adopta aquí}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Referencia} & \textbf{Aplicación} & \textbf{Cómo presenta el SOM} & \textbf{Qué se adopta aquí}\\
+\midrule
+\endhead
+\textcite{camus2011multivariate} & Clima de oleaje multivariado, incluyendo viento, en series temporales de un punto. & Tipos de estado de mar organizados en una malla 2D; lectura conjunta de parámetros y distribución de ocurrencias. & Referente principal: nodos como estados meteo-oceanográficos, no como ubicaciones.\\
+\textcite{camus2011clustering} & K-means y SOM para agrupar estados de oleaje. MDA para seleccionar subconjuntos. & Tipos de oleaje organizados en una malla bidimensional. & Sustenta la visualización multivariada mediante SOM.\\
+\textcite{barbariol2016} & Caracterización de extremos de oleaje. & Muestra mapas SOM y discute explícitamente la dificultad para representar eventos raros. & Mantener cautela: este hito no etiqueta automáticamente extremos o marejadas.\\
+\textcite{liu2005} & Corrientes en West Florida Shelf. & Campos de corriente en una malla $3\times4$, frecuencia y secuencia de BMU. & Describir los patrones físicos y su evolución en el tiempo.\\
+\textcite{liu2006performance} & Evaluación metodológica del SOM. & Pruebas de sensibilidad y capacidad para extraer patrones conocidos y ruidosos. & Respaldar la necesidad de evaluar configuración y no tratar SOM como caja negra.\\
+\textcite{liu2006sst} & Temperatura superficial del mar. & SOM y SOM jerárquico para visualizar campos de temperatura. & Presentar los prototipos en variables físicas.\\
+\textcite{liu2007} & Corrientes medidas con radar HF y ADCP. & Mapas y secuencias de patrones de corriente por banda de frecuencia. & Integrar fuentes de datos y describir la evolución de los patrones.\\
+\textcite{mau2007} & Flujos de Long Island Sound. & Malla $2\times2$, promedios por nodo y comparación con clasificación manual y EOF. & Justificar el tamaño de la malla para el problema estudiado.\\
+\textcite{mihanovic2011} & Corrientes del Adriático y viento. & Malla $4\times3$ con patrones de circulación y forzamiento eólico. & Relevancia directa de analizar variables oceánicas y viento conjuntamente.\\
+\textcite{naegele2025} & Regímenes de viento costero. & Nodos mostrados como regímenes físicos y análisis posterior de transiciones. & Presentar primero el mapa y después sus análisis temporales.\\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\subsubsection{Criterios de lectura del SOM}
+De los ejemplos revisados se extraen cuatro decisiones de presentación que se aplican en este documento:
+\begin{enumerate}[label=\arabic*.]
+\item \textbf{El SOM se presenta como mapa}: la topología y la vecindad son parte del resultado.
+\item \textbf{Los nodos se interpretan mediante variables físicas}: un número de nodo por sí solo no es un resultado oceanográfico.
+\item \textbf{La configuración debe justificarse}: número de nodos, preprocesamiento y variables deben documentarse.
+\item \textbf{El análisis temporal sigue a la caracterización del mapa}: aquí se estudian frecuencia y persistencia; transiciones y extremos quedan fuera del alcance.
+\end{enumerate}
+
+\subsection{Pregunta, objetivos e hipótesis de trabajo}
+La pregunta de investigación es: ¿en qué medida cambia la distribución de frecuencias de los estados conjuntos de oleaje y viento frente a Valparaíso entre Historical y las ventanas futuras Mid y End de RCP8.5, y cuánto coinciden los cinco modelos climáticos en la dirección de esos cambios? Historical aporta la referencia. Mid y End corresponden a dos ventanas temporales de la misma trayectoria futura RCP8.5.
+
+El objetivo general es caracterizar los estados conjuntos de oleaje y viento en el punto estudiado frente a Valparaíso, comparar su frecuencia entre Historical, Mid y End bajo RCP8.5 y evaluar el acuerdo entre los cinco modelos sobre el sentido del cambio. Los objetivos específicos son describir los perfiles de cada modelo y ventana, medir cuánto se redistribuyen las frecuencias frente a Historical y examinar cómo varían la persistencia y la estacionalidad.
+
+La hipótesis de trabajo plantea dos resultados contrastables. Dentro de cada modelo, la redistribución total frente a Historical es mayor en End que en Mid. Además, para algunos estados se espera que los cinco modelos coincidan en el sentido del cambio de frecuencia. Se evalúan la magnitud de la redistribución, el acuerdo de signo y la sensibilidad a la variación entre años. El SOM global del Hito 1 se conserva como antecedente metodológico.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[node distance=8mm and 7mm, every node/.style={font=\small}, box/.style={draw=azul,rounded corners,fill=azulclaro,minimum height=12mm,text width=0.18\textwidth,align=center}, arr/.style={-{Latex[length=2.5mm]},thick,draw=azul}]
+\node[box] (a) {1. Datos de entrada\\9 variables, 5 modelos, 3 escenarios};
+\node[box,right=of a] (b) {2. Preprocesamiento\\faltantes, circularidad, estandarización};
+\node[box,right=of b] (c) {3. PCA histórico\\8 componentes, 96,474\,\%};
+\node[box,right=of c] (d) {4. SOM\\mapas separados y referencia histórica};
+\draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d);
+\end{tikzpicture}
+\caption{Resumen del flujo revisado: transformación ajustada con Historical, SOM independientes y una referencia histórica fija para comparar frecuencias.}
+\end{figure}
+
+\section{Metodología}
+\subsection{Datos de entrada}
+La base reúne series de oleaje y viento cada tres horas en un punto offshore ($33^{\circ}$ S, $73^{\circ}$ O), con cinco modelos y tres ventanas por modelo. Cada fila reúne las variables de una combinación modelo--ventana en un mismo instante.
+
+\begin{table}[H]
+\centering
+\caption{Características de la base utilizada.}
+\begin{tabularx}{\textwidth}{@{}p{0.31\textwidth}Y@{}}
+\toprule
+\textbf{Elemento} & \textbf{Descripción}\\
+\midrule
+Archivo de trabajo & \texttt{database oleaje viento valparaiso.csv}\\
+Registros totales & 876.560\\
+Modelos & Access1.0, CMCC-CM, EC-EARTH, MIROC5, MRI-CGCM3\\
+Ventanas & Historical, Mid RCP8.5, End RCP8.5\\
+Resolución temporal & 3 horas\\
+Historical & 1985--2004\\
+Mid RCP8.5 & 2026--2045\\
+End RCP8.5 & 2081--2100\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{Variables físicas consideradas}
+\begin{table}[H]
+\centering
+\caption{Variables físicas utilizadas.}
+\begin{tabularx}{\textwidth}{@{}p{0.23\textwidth}Y@{}}
+\toprule
+\textbf{Variable} & \textbf{Interpretación}\\
+\midrule
+Hm0 [m] & Altura significativa de ola.\\
+Tpeak [s] & Período asociado al máximo espectral.\\
+Tz [s] & Período de cruce por cero.\\
+Tm10 [s] & Período medio espectral $m_{-1}/m_0$.\\
+Tm01 [s] & Período medio espectral $m_0/m_1$.\\
+PWD & Dirección de pico de oleaje.\\
+MWD & Dirección media de oleaje.\\
+windspeed & Velocidad del viento (unidad original no documentada).\\
+winddir & Dirección del viento.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La elección multivariada evita representar el clima marítimo únicamente mediante Hm0. Este planteamiento es coherente con aplicaciones multivariadas de SOM en clima de oleaje \parencite{camus2011multivariate,camus2011clustering}.
+
+\subsection{Preprocesamiento y control de calidad}
+\subsubsection{Registros faltantes}
+Se detectaron nueve registros con Hm0 faltante. No fueron interpolados ni sustituidos artificialmente. Esos registros se excluyeron del espacio utilizado por PCA y SOM, resultando 876.551 observaciones completas.
+
+\subsubsection{Tratamiento de variables direccionales}
+PWD, MWD y winddir son variables circulares. Trabajarlas directamente en grados introduce una discontinuidad artificial en $0^{\circ}/360^{\circ}$. Por ello cada dirección se representa mediante
+\[
+x=\sin(\theta), \qquad y=\cos(\theta).
+\]
+Las nueve variables físicas se representan mediante seis escalares y seis componentes direccionales. El único PWD registrado fuera del intervalo habitual ($660{,}26^{\circ}$) equivale a $300{,}26^{\circ}$ al aplicar seno y coseno.
+
+\subsubsection{Estandarización y ponderación}
+Se estandarizaron las doce dimensiones y se multiplicaron las componentes de seno y coseno por $1/\sqrt{2}\approx0{,}7071$. El factor reduce a la mitad el aporte cuadrático de cada componente direccional en el espacio estandarizado previo al PCA.
+
+\begin{tcolorbox}[colback=azulclaro,colframe=azul]
+Para el análisis puntual, \textcite{camus2011multivariate} usa normalización por rango, selección MDA y una distancia euclidiana--circular. En Valparaíso se utilizan todos los registros válidos y se asignan los BMU mediante distancia euclídea en los scores del PCA ponderado.
+\end{tcolorbox}
+
+\subsection{PCA del experimento exploratorio}
+\subsubsection{Justificación}
+El diagnóstico de correlaciones mostró redundancia elevada entre variables de período: Tz--Tm01 = 0,9757; Tm10--Tm01 = 0,9442; Tz--Tm10 = 0,8614. En lugar de eliminar variables de forma arbitraria, se aplicó PCA sobre el espacio estandarizado y ponderado.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{som_correlacion_variables.png}
+\caption{Correlación lineal de Pearson entre las variables escalares del estudio.}
+\end{figure}
+
+\subsubsection{Selección del número de componentes}
+En el experimento exploratorio global se adoptó como criterio superar 95\,\% de varianza explicada. Ocho componentes retuvieron 96,40\,\% de la varianza del espacio preprocesado. El nuevo experimento climático ajusta otro PCA solo con Historical y obtiene 96,474\,\% con ocho componentes; ambas cifras describen espacios de ajuste distintos.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.76\textwidth]{som_pca_ponderado_varianza.png}
+\caption{Varianza explicada acumulada del PCA ponderado exploratorio.}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Varianza explicada de las ocho componentes retenidas.}
+\begin{tabular}{ccc}
+\toprule
+\textbf{Componente} & \textbf{Varianza (\%)} & \textbf{Acumulada (\%)}\\
+\midrule
+PC1 & 39,53 & 39,53\\
+PC2 & 18,21 & 57,74\\
+PC3 & 14,05 & 71,79\\
+PC4 & 10,10 & 81,89\\
+PC5 & 5,46 & 87,35\\
+PC6 & 4,25 & 91,59\\
+PC7 & 2,73 & 94,32\\
+PC8 & 2,08 & 96,40\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La PC1 está asociada principalmente a Tm01, Tz y Tm10; PC2 y PC3 incorporan con mayor fuerza Hm0, velocidad de viento y estructura direccional; PC4 está fuertemente asociada a Tpeak; PC5 captura de forma destacada la dirección del viento. El PCA condensa covariaciones sin convertir el análisis en una clasificación puramente abstracta.
+
+\subsection{Entrenamiento exploratorio del SOM global}
+\subsubsection{Qué representa un nodo SOM}
+El SOM recibe cada observación temporal como un vector de ocho componentes PCA. Para cada vector identifica el prototipo más cercano, denominado Best Matching Unit (BMU). Durante el entrenamiento se actualiza ese prototipo y su vecindad, de modo que observaciones similares queden representadas en regiones próximas de la malla \parencite{kohonen2001}.
+
+\begin{tcolorbox}[colback=azulclaro,colframe=azul,title=Distinción conceptual clave]
+\textbf{Un punto espacial fijo no significa un único nodo SOM.} El punto espacial describe dónde se extrajeron los datos. Los nodos SOM representan prototipos de estados meteo-oceanográficos construidos a partir de cientos de miles de observaciones temporales. Esta distinción es especialmente relevante porque \textcite{camus2011multivariate} demuestra precisamente la aplicación de SOM a series de estados de mar en un punto particular.
+\end{tcolorbox}
+
+Los scores PCA ingresan al SOM sin whitening ni reestandarización posterior.\par
+
+\begin{center}
+\begin{tikzpicture}[x=0.24cm,y=0.24cm]
+  \foreach \x in {0,...,9} {
+    \foreach \y in {0,...,9} {
+      \fill[azulclaro] (\x,\y) rectangle (\x+0.88,\y+0.88);
+    }
+  }
+  \draw[orange!85!black,line width=1pt] (2,6) rectangle (2.88,6.88);
+  \draw[orange!85!black,-{Latex},line width=0.8pt] (2.88,6.44) -- (12.5,6.44);
+  \node[anchor=west,align=left,draw=azul,rounded corners,fill=white,inner sep=6pt] at (12.5,6.44)
+    {\textbf{Prototipo de un nodo}\\[2pt]\small Altura, períodos y direcciones del oleaje\\\small Velocidad y dirección del viento};
+  \node[anchor=north] at (4.94,-0.3) {\small Malla SOM $10\times10$};
+\end{tikzpicture}\\[-1pt]
+\small Esquema conceptual. El recuadro señala un nodo y los colores ilustran la cuadrícula.
+\end{center}
+
+\subsubsection{Configuración y reproducibilidad}
+\begin{table}[H]
+\centering
+\caption{Configuración usada en el entrenamiento.}
+\begin{tabularx}{\textwidth}{@{}p{0.33\textwidth}Y@{}}
+\toprule
+\textbf{Elemento} & \textbf{Configuración}\\
+\midrule
+Entrada & 876.551 observaciones $\times$ 8 componentes PCA\\
+Implementación & MiniSom\\
+Inicialización & Inicialización PCA de pesos\\
+Vecindad & Gaussiana\\
+Semilla & 42\\
+Entrenamiento & Una pasada completa sobre los registros\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{Selección de la malla}
+Se compararon tres resoluciones mediante QE, TE, nodos vacíos y ocupación. \textcite{mau2007} justifica la malla según la aplicación. Los errores QE y TE se usan como diagnósticos internos del SOM \parencite{liu2006performance,liu2007,mihanovic2011}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.79\textwidth]{som_validacion_mallas.png}
+\caption{Comparación de las mallas $5\times5$, $7\times7$ y $10\times10$ del SOM global exploratorio.}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Métricas de selección de la malla.}
+\begin{tabular}{cccccc}
+\toprule
+\textbf{Malla} & \textbf{Nodos} & \textbf{QE} & \textbf{TE} & \textbf{Vacíos} & \textbf{Ocup. máx.}\\
+\midrule
+$5\times5$ & 25 & 1,583845 & 0,107930 & 0 & 5,870\,\%\\
+$7\times7$ & 49 & 1,505137 & 0,049562 & 0 & 4,704\,\%\\
+$10\times10$ & 100 & 1,445573 & 0,032880 & 0 & 2,604\,\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La malla $10\times10$ presentó el menor QE y TE de las alternativas evaluadas y no dejó nodos vacíos. Se utiliza como configuración de trabajo para el cierre del Hito 1, sin afirmar que sea un óptimo universal.
+
+
+\subsection{Diseño climático revisado: SOM separados y referencias Historical}
+\label{sec:diseno_climatico}
+El código 41 ajustó el escalado y el PCA con 292.195 registros válidos Historical (58.439 por modelo). Ocho componentes retuvieron el 96,474\,\% de la varianza histórica en el espacio estandarizado y ponderado. Los scores de Historical, Mid y End se obtuvieron con esa misma transformación, sin whitening ni reajuste.
+
+Se entrenó un SOM por cada modelo y escenario, usando únicamente los registros de esa combinación: quince mapas por malla. Se evaluaron mallas $5\times5$, $7\times7$ y $10\times10$, con inicialización PCA de pesos, vecindad gaussiana, tasa inicial 0,5, $\sigma=L/3$ para lado $L$, semilla 42 y una pasada completa. Un SOM adicional por malla se entrenó exclusivamente con Historical de los cinco modelos. En total se entrenaron 48 mapas. Cada mapa independiente describe la organización propia de su subconjunto; los números de nodo entre esos mapas no son equivalentes.
+
+Para evaluar mallas se usaron el error de cuantización (QE), el error topográfico (TE) y la ocupación. Sean $x_i$ los vectores PCA y $w_{b(i)}$ el prototipo de su unidad mejor coincidente (BMU). Entonces
+\[
+\mathrm{QE}=\frac{1}{N}\sum_{i=1}^{N}\lVert x_i-w_{b(i)}\rVert_2,
+\qquad
+\mathrm{TE}=\frac{1}{N}\sum_{i=1}^{N}\mathbf{1}\{b_1(i),b_2(i)\ \text{no son vecinos}\}.
+\]
+En TE se consideran los vecinos horizontales, verticales y diagonales. QE y TE describen el ajuste a los registros de entrenamiento y la conservación local de la vecindad. Se registran también los nodos vacíos y el porcentaje asignado al nodo más frecuente. Se comparan las mallas dentro del mismo subconjunto y espacio PCA.
+
+Los prototipos físicos se aproximaron reconstruyendo los pesos desde las ocho componentes y revirtiendo la ponderación y la estandarización. Cada dirección se recuperó con $\operatorname{atan2}(\mathrm{seno},\mathrm{coseno})$, en grados módulo $360^{\circ}$.
+
+Para medir cambios de frecuencia dentro de cada modelo, Mid y End se asignaron a su SOM Historical fijo sin actualizar los pesos. El acuerdo de cinco modelos se calculó sobre la referencia Historical común, que permite evaluar el mismo prototipo en todos los modelos. Para un modelo $m$, escenario $s$ y nodo histórico $k$, se usó $f_{m,s,k}=100N_{m,s,k}/N_{m,s}$ y $\Delta f_{m,s,k}=f_{m,s,k}-f_{m,H,k}$, en puntos porcentuales. El cambio multimodelo es la media aritmética de los cinco cambios individuales, con igual peso por modelo; el acuerdo cuenta cuántos comparten el signo. Ninguno de estos conteos constituye una prueba de significancia estadística.
+
+La dispersión entre modelos durante Historical se refiere a diferencias de frecuencia entre sus simulaciones del mismo período. El cambio proyectado se calcula dentro de cada modelo, respecto de su propia frecuencia Historical. Por eso se presentan por separado la magnitud del cambio, su rango entre modelos y la coincidencia de signo.
+
+Los SOM independientes se compararon adicionalmente por emparejamiento uno-a-uno de prototipos que minimiza su distancia euclidiana total en el espacio PCA histórico. Ese emparejamiento es un diagnóstico estructural descriptivo; no convierte los identificadores de nodo en equivalencias físicas exactas.
+
+Para el análisis temporal se usaron las asignaciones a referencias Historical fijas. Un período continuo conserva el mismo nodo en registros sucesivos separados exactamente por tres horas, dentro de un modelo y escenario. Su duración representada es tres horas por registro; un salto temporal inicia otro período. Se calcularon el número de períodos por veinte años, su duración media y las frecuencias de cada nodo por año y por mes. Cada porcentaje anual o mensual usa como denominador los registros válidos de su modelo, escenario y período calendario. Los cambios de persistencia se comparan dentro de cada modelo; el acuerdo entre modelos sobre un mismo nodo se informa únicamente para la referencia Historical común. El código 44 repite estos cálculos en las mallas $5\times5$, $7\times7$ y $10\times10$ sin reentrenamiento.
+
+\subsubsection{Redistribución y sensibilidad temporal}
+\label{sec:metodo_redistribucion}
+Para cada malla $g$, modelo $m$ y escenario futuro $s$, el código 45 resumió el cambio de ocupación respecto de Historical como
+\[
+R^{(g)}_{m,s}=\frac{1}{2}\sum_{k\in g}\left|f^{(g)}_{m,s,k}-f^{(g)}_{m,H,k}\right|,
+\]
+en puntos porcentuales. La mitad evita contar dos veces la frecuencia que sale de unos nodos y entra en otros. También se resumieron períodos globales y redistribución anual y mensual. El orden de Mid y End se compara dentro de un mismo modelo y malla; al cambiar la resolución también cambian las particiones y los identificadores.
+
+El código 46 evaluó la sensibilidad temporal de $D=R(\mathrm{End},H)-R(\mathrm{Mid},H)$ a partir de los conteos anuales del código 44. Se remuestrearon años completos con reposición, por separado para cada modelo y escenario, en 5.000 réplicas. El análisis principal usó bloques móviles no circulares de dos años; bloques de uno y tres años sirvieron como comprobación. Cada réplica se normalizó por su número de registros. Los cinco modelos, el PCA, los SOM y sus asignaciones permanecieron fijos.
+
+El remuestreo usa los conteos anuales por nodo. Cada año conserva su composición de frecuencias y los bloques de años consecutivos conservan parte de la dependencia interanual.
+
+\subsubsection{Sensibilidad a la inicialización del SOM}
+\label{sec:metodo_inicializacion51}
+El código 51 comparó los mapas Historical comunes con inicialización PCA del código 41 con tres arranques alternativos por malla. En cada arranque se eligió un registro Historical distinto para inicializar cada nodo, mediante muestreo sin reposición con semillas 101, 202 y 303. Se conservaron las ocho coordenadas PCA, el orden de entrenamiento fijado con la semilla 42, la tasa inicial de 0,5, la vecindad gaussiana con $\sigma=L/3$ y una pasada completa. Así, la comparación aísla el efecto de los prototipos de partida.
+
+Se comprobó que los pesos iniciales fueran distintos. Se compararon QE, TE y ocupación en Historical y se recalculó $D$ por modelo tras asignar las tres ventanas. Los pesos finales se examinaron bajo las ocho simetrías de la cuadrícula, que conservan la vecindad.
+
+
+\section{Resultados}
+En las tres mallas evaluadas, los cinco modelos mostraron una mayor redistribución de frecuencias de los estados de oleaje y viento en End que en Mid respecto de Historical. En la referencia común de $10\times10$, la redistribución media fue de 6,21 puntos porcentuales en Mid y 11,92 en End (Figura~\ref{fig:sintesis_mallas45}).
+
+\input{resultados_defensa}
+\input{seccion_temporal_referencias_historicas}
+\input{seccion_sintesis_mallas_historicas}
+\input{seccion_incertidumbre_temporal}
+\section{Discusión}
+La comparación descriptiva de Hm0 en los registros simulados y la lectura del SOM aportan resultados complementarios. Los cambios de mediana y P95 del Cuadro~\ref{tab:hm0_defensa} caracterizan la distribución de alturas en cada ventana. Las frecuencias sobre el catálogo común permiten identificar qué combinaciones de altura, período, dirección y viento ganan o pierden presencia.
+
+La separación entre mapas entrenados por escenario y referencias Historical fijas responde a dos preguntas distintas. Los mapas independientes permiten describir la estructura propia de cada subconjunto, pero su orientación y sus identificadores de nodo pueden cambiar. La referencia histórica conserva prototipos constantes y permite atribuir los contrastes de frecuencia a cambios de ocupación, no a un cambio de definición de las celdas. En el conjunto de estados con mayores aumentos y descensos en End se superponen las alturas prototipales Hm0; también varían períodos y ángulos. Esto impide resumir el resultado como un aumento uniforme de intensidad del oleaje.
+
+La síntesis de las tres resoluciones muestra que la mayor redistribución de End frente a Mid se repite en todos los modelos. Esa regularidad corresponde a distribuciones completas dentro de cada malla, no a un mismo nodo rastreado entre mallas. El remuestreo de años mantiene el signo de esta diferencia en los intervalos condicionales, pero no cuantifica la incertidumbre estructural de los modelos ni la del entrenamiento. Las medidas de persistencia global no ofrecen una conclusión uniforme sobre duración: el resultado más consistente es la redistribución de ocupación de estados.
+
+\subsection{Fortalezas}
+El análisis utiliza todos los registros válidos de los cinco modelos y tres escenarios. La transformación ajustada con Historical permite proyectar Mid y End en el mismo espacio de entrada. Las referencias históricas fijas mantienen el significado de cada nodo durante la comparación de frecuencias, y las tres resoluciones permiten comprobar si el orden entre escenarios depende de la malla elegida.
+
+\subsection{Aspectos abiertos}
+\begin{itemize}
+\item La validación regional de las series de oleaje y viento requiere compararlas con observaciones locales. \textcite{naegele2025} ilustra este tipo de contraste con registros lidar de viento costero.
+\item Los archivos fuente disponibles no permiten confirmar la unidad de \texttt{windspeed} ni si las direcciones indican procedencia o propagación. Se conservan sus valores originales y no se les asigna una interpretación angular desde/hacia.
+\item El remuestreo de la Sección~\ref{sec:incertidumbre46} cubre la variación de años con cinco modelos, PCA y SOM fijos. No permite afirmar significancia climática general ni por nodo.
+\item La selección de $10\times10$ se limita a tres tamaños y la ponderación direccional es una adaptación práctica. La comprobación de inicializaciones del código 51 mantuvo fijo el orden de los registros y una sola pasada de entrenamiento. Evaluar órdenes, tasas o números de pasadas diferentes ampliaría el alcance de esa prueba.
+\item Los nodos carecen de etiquetas físicas externas. Asociarlos a extremos o regímenes específicos requiere criterios adicionales \parencite{barbariol2016}.
+\end{itemize}
+
+\subsection{Trazabilidad y trabajo pendiente}
+\begin{table}[H]
+\centering
+\caption{Trazabilidad de los productos utilizados en el informe. Las carpetas se ubican bajo \texttt{data/processed/som/}.}
+\begin{tabularx}{\textwidth}{@{}p{0.16\textwidth}Y@{}}
+\toprule
+Código & Productos y función\\
+\midrule
+27 & PCA ponderado: varianza, cargas, parámetros y resumen.\\
+29 & Comparación de mallas y pesos del SOM seleccionado.\\
+30 & Asignaciones y prototipos definitivos, frecuencias y cambios.\\
+31 & Períodos continuos, persistencia y frecuencias anuales.\\
+32 & U-Matrix y mapa físico Hm0.\\
+33 & Frecuencias por modelo/escenario, cambios, ensamble y acuerdo.\\
+34 & Cruce físico de nodos, comparación Mid--End y selección de 18 casos.\\
+35 & Número de períodos, duración, diferencias y acuerdo por modelo.\\
+36 & Variación anual y mensual, cambios estacionales y láminas con resultados reales.\\
+37 & Frecuencias, cambios y acuerdo por modelo y escenario en las tres mallas.\\
+39 & Persistencia y variación anual y mensual en las tres mallas del análisis exploratorio.\\
+41 & PCA histórico, 48 SOM y asignaciones sobre referencias Historical.\\
+42 & Emparejamiento descriptivo de prototipos y diagnóstico de representación futura.\\
+43 & Paneles en español y selección de estados de la referencia Historical.\\
+44 & Persistencia y variación anual y mensual sobre referencias Historical fijas, en tres mallas.\\
+45 & Síntesis de redistribución, persistencia global y estructura temporal entre mallas.\\
+46 & Remuestreo de años y sensibilidad de la redistribución End frente a Mid.\\
+48 & Figuras por modelo para presentar U-Matrix, Hm0 y cambios de frecuencia.\\
+50 & Mapas de componentes físicos, cambio de frecuencia y tabla de nodos de la referencia Historical común.\\
+51 & Sensibilidad a la inicialización de las referencias Historical comunes y auditoría de simetrías de las mallas.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Los códigos 31, 35--37 y 39 corresponden al SOM global exploratorio y se conservan en anexos para trazabilidad; sus números de nodo no se trasladan al diseño con referencia Historical. Quedan por confirmar los metadatos de viento y direcciones, ampliar la evaluación a otros órdenes o números de pasadas y definir criterios externos para estudiar extremos o regímenes. Una afirmación de significancia climática general requeriría considerar otras realizaciones y fuentes de incertidumbre, incluida la dependencia entre modelos.
+
+\section{Conclusiones}
+La base multivariada permite clasificar 876.551 observaciones válidas de oleaje y viento en estados SOM físicamente interpretables. El SOM global del Hito 1 acreditó el funcionamiento de la cadena de preprocesamiento, PCA y entrenamiento, pero no es la referencia principal para las nuevas comparaciones climáticas solicitadas por la profesora.
+
+El experimento revisado ajustó escalado y PCA únicamente con Historical; ocho componentes conservaron 96,474\,\% de la varianza histórica del espacio ponderado. Se entrenaron 45 SOM independientes para los cinco modelos, tres escenarios y tres mallas, además de tres referencias multimodelo Historical. Todos los nodos quedaron ocupados. Entre las tres mallas ensayadas, $10\times10$ tuvo el menor QE en las quince combinaciones y el menor TE en doce de ellas; no se afirma un óptimo universal.
+
+Los mapas independientes muestran la estructura propia de cada modelo y escenario, pero su numeración no es directamente comparable. Por ello, las diferencias de frecuencia se calcularon sobre referencias Historical fijas. En la referencia común $10\times10$, los nodos históricos 28, 38 y 5 aumentan en End con acuerdo de los cinco modelos, mientras 91, 71 y 61 disminuyen con el mismo acuerdo. Los estados que ganan y pierden frecuencia presentan rangos de Hm0 superpuestos y combinaciones distintas de períodos, viento y ángulos; la lectura es una redistribución multivariada, no un aumento uniforme de altura de ola.
+
+La comparación directa de las series simuladas por modelo muestra una disminución del P95 de Hm0 en End respecto de Historical en los cinco modelos. El cambio de la mediana de Hm0 depende del modelo (Cuadro~\ref{tab:hm0_defensa}). Estos resultados describen las alturas de las series disponibles para el punto estudiado.
+
+El análisis temporal con la nueva referencia común $10\times10$ muestra que en End el nodo 28 aumenta tanto en número de períodos como en duración media, mientras el 71 disminuye en ambas medidas, con acuerdo de los cinco modelos. El nodo 91 pierde frecuencia y períodos en los cinco modelos; la duración media disminuye en cuatro. Su caída de frecuencia es más marcada en junio, julio y agosto. La variación anual y la dispersión entre modelos se presentan descriptivamente.
+
+En las tres mallas y los cinco modelos, End presenta mayor redistribución de frecuencias respecto de Historical que Mid. El signo del contraste también se mantiene en intervalos percentiles obtenidos al remuestrear años completos, condicionado a estas simulaciones y referencias fijas. Esta conclusión no depende del número asignado a un nodo ni supone que un mismo ID represente el mismo estado entre resoluciones. El comportamiento de la duración global de los períodos es menos uniforme, por lo que no se concluye un acortamiento general de todos los estados.
+
+La interpretación climática sigue condicionada a las simulaciones disponibles. La unidad de \texttt{windspeed} y la convención desde/hacia de las direcciones siguen sin documentarse; el acuerdo de signo y el intervalo temporal condicionado no prueban atribución ni significancia climática general. Los nodos con el mismo número en mallas distintas no son estados equivalentes y el análisis temporal no prueba una tendencia secular dentro de cada ventana.
+
+La comprobación con arranques alternativos reprodujo la solución de las tres referencias Historical comunes al alinear sus cuadrículas. La estabilidad observada corresponde a las inicializaciones ensayadas y a la configuración de entrenamiento utilizada.
+
+\clearpage
+\printbibliography[title={Referencias}]
+
+\appendix
+\section{Análisis exploratorios previos con SOM global}
+Las secciones siguientes se conservan para trazabilidad. Utilizan un SOM entrenado con los cinco modelos y tres escenarios y, por tanto, sus números de nodo, métricas y resultados temporales no se equiparan con el nuevo análisis de referencia Historical.
+\subsection{SOM global exploratorio del Hito 1}
+\subsubsection{Mapa de prototipos: primera lectura física}
+La primera lectura física del SOM exploratorio utiliza el Hm0 de cada prototipo, siguiendo el enfoque de aplicaciones en corrientes, temperatura superficial del mar y viento \parencite{liu2005,liu2006sst,mihanovic2011,naegele2025}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{32_mapa_nodos_Hm0.png}
+\caption{Mapa de nodos del SOM global exploratorio representado mediante el Hm0 de cada prototipo.}
+\label{fig:hm0}
+\end{figure}
+
+La Figura~\ref{fig:hm0} organiza los prototipos en la malla según su similitud. El Hm0 de los prototipos reconstruidos varía aproximadamente entre 1,77 y 3,59\,m. Los extremos de la serie original se estiman a partir de las observaciones individuales.
+
+\subsubsection{U-Matrix: estructura y fronteras internas}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{32_U_Matrix_SOM.png}
+\caption{U-Matrix del SOM global exploratorio $10\times10$: distancia media entre prototipos vecinos en el espacio PCA.}
+\label{fig:umatrix}
+\end{figure}
+
+En cada celda, la U-Matrix promedia las distancias euclídeas en el espacio PCA a los vecinos horizontales, verticales y diagonales disponibles. Los valores bajos indican prototipos localmente parecidos y los altos, mayor separación entre vecinos en la malla.
+
+La U-Matrix no permite asignar automáticamente etiquetas como ``tormenta'', ``swell'' o ``marejada''. \textcite{barbariol2016} muestra, además, que los extremos requieren tratamiento específico porque pueden estar subrepresentados por un SOM entrenado sobre la frecuencia global de los estados.
+
+\subsubsection{Ejemplos de prototipos}
+\begin{table}[H]
+\centering
+\caption{Ejemplos de prototipos del SOM $10\times10$.}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{rrrrrrr}
+\toprule
+\textbf{Nodo} & \textbf{Hm0 [m]} & \textbf{Tpeak [s]} & \textbf{Tm01 [s]} & \textbf{Viento} & \textbf{Observaciones} & \textbf{Ocupación}\\
+\midrule
+1 & 2,12 & 18,00 & 8,30 & 6,66 & 22.825 & 2,604\,\%\\
+7 & 3,59 & 15,48 & 10,65 & 8,00 & 12.514 & 1,428\,\%\\
+12 & 2,31 & 17,07 & 8,25 & 8,01 & 702 & 0,080\,\%\\
+30 & 2,57 & 14,87 & 11,53 & 2,50 & 13.928 & 1,589\,\%\\
+76 & 1,77 & 11,89 & 7,40 & 5,91 & 6.999 & 0,798\,\%\\
+100 & 3,55 & 12,55 & 7,49 & 12,45 & 9.030 & 1,030\,\%\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+La tabla muestra que los nodos representan combinaciones de variables y no niveles aislados de Hm0. El nodo 100, por ejemplo, combina Hm0 elevado con un valor alto de windspeed en la escala original, mientras que el nodo 30 presenta un valor mucho menor y períodos más largos. Esta diversidad es el fundamento de la clasificación multivariada.
+
+\subsection{Trazabilidad del Hito 1 exploratorio}
+\begin{table}[H]
+\centering
+\caption{Verificación contra los cuatro pasos solicitados.}
+\begin{tabularx}{\textwidth}{@{}p{0.08\textwidth}p{0.25\textwidth}Yp{0.13\textwidth}@{}}
+\toprule
+\textbf{Paso} & \textbf{Requisito} & \textbf{Evidencia} & \textbf{Estado}\\
+\midrule
+1 & Datos de entrada & 876.560 registros; 5 modelos; 3 escenarios; 9 variables físicas. & Cumplido\\
+2 & Preprocesamiento & Control de faltantes; circularidad; estandarización; ponderación. & Cumplido\\
+3 & PCA & 8 componentes; 96,40\,\% de varianza retenida. & Cumplido\\
+4 & SOM & Entrenamiento, BMU, comparación de mallas, mapa físico y U-Matrix. & Cumplido\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{tcolorbox}[colback=azulclaro,colframe=azul,title=Conclusión del hito]
+El producto de cierre no es únicamente un código ejecutado. Existe trazabilidad desde los datos de entrada hasta la representación SOM, se justifica la reducción dimensional, se documenta la elección de malla y se muestran dos visualizaciones interpretables siguiendo el patrón de presentación observado en aplicaciones científicas de SOM.
+\end{tcolorbox}
+
+\input{avances_20260926}
+\input{avances_20261002}
+\input{mallas_espanol.tex}
+\section{Lectura rápida de los indicadores exploratorios}
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{@{}p{0.22\textwidth}p{0.35\textwidth}Y@{}}
+\toprule
+\textbf{Indicador} & \textbf{Pregunta que responde} & \textbf{Resultado Hito 1}\\
+\midrule
+PCA acumulado & ¿Cuánta variabilidad conserva la reducción? & 96,40\,\% con 8 componentes.\\
+QE & ¿Qué tan cerca quedan los datos de su prototipo? & 1,445573 para $10\times10$.\\
+TE & ¿Qué tan bien conserva vecindad el mapa? & 0,032880 para $10\times10$.\\
+Nodos vacíos & ¿Hay prototipos sin observaciones? & 0.\\
+U-Matrix & ¿Dónde cambian más los prototipos vecinos? & Visualización generada.\\
+Mapa Hm0 & ¿Cómo varía una propiedad física en la malla? & Visualización generada.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+
+
+\end{document}

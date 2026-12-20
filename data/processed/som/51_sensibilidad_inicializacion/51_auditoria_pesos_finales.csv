@@ -1,0 +1,10 @@
+﻿malla,semilla,error_maximo_alineado,reflexion_filas_previa,rotacion_antihoraria_grados,identidad_bit_a_bit_alineada
+10x10,101,0.0,False,270,True
+10x10,202,0.0,False,0,True
+10x10,303,0.0,False,180,True
+7x7,101,0.0,True,0,True
+7x7,202,0.0,True,0,True
+7x7,303,0.0,False,0,True
+5x5,101,0.0,False,270,True
+5x5,202,0.0,False,0,True
+5x5,303,0.0,False,0,True

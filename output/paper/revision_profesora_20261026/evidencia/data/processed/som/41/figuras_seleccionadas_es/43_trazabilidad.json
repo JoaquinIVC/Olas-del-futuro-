@@ -1,0 +1,13 @@
+{
+  "script_sha256": "ec5957c9bdcfc1c8b8c81fdd1325c0e0d40435b8857c9eb478f2864d59373310",
+  "training": false,
+  "grid": "10x10",
+  "models": [
+    "Access1.0",
+    "CMCC-CM",
+    "EC-EARTH",
+    "MIROC5",
+    "MRI-CGCM3"
+  ],
+  "warning": "Panels of independently trained SOMs do not align node identities."
+}

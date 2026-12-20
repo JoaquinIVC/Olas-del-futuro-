@@ -1,0 +1,1 @@
+Finalmente, estas son las referencias principales del estudio: Camus y colaboradores para la caracterización multivariada con SOM, Liu y colaboradores para las métricas de evaluación del mapa, y Barbariol y colaboradores para el análisis de extremos. Muchas gracias, quedo disponible para sus preguntas.

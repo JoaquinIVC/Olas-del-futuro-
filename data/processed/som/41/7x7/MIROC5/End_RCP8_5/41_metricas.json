@@ -1,0 +1,12 @@
+{
+  "model": "MIROC5",
+  "scenario": "End RCP8.5",
+  "grid": "7x7",
+  "n_records": 58432,
+  "qe": 1.4658390254576326,
+  "te": 0.05977888828039431,
+  "occupied_nodes": 49,
+  "max_occupation_pct": 3.4843921139101863,
+  "elapsed_seconds": 2.1145061000133865,
+  "weights_sha256": "1a49c53814bcc9cf5129880c65a6baa9dce33e9ef1bfdc26f4cda4466f04eea6"
+}

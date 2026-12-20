@@ -1,0 +1,1 @@
+Este diagrama resume el flujo completo del proyecto: partimos de los 876 mil 551 registros preparados, los proyectamos al espacio PCA histórico de ocho componentes y entrenamos los mapas SOM en resoluciones de cinco por cinco, siete por siete y diez por diez como referencias fijas. Sobre esa base común comparamos frecuencias, acuerdo entre modelos, persistencia y sensibilidad.

@@ -1,0 +1,1 @@
+Comparé mallas de cinco por cinco, siete por siete y diez por diez según su ajuste, conservación de vecindad y ocupación. Elegí la de diez por diez para visualizar los estados porque obtuvo un buen ajuste y ocupó la totalidad de sus cien nodos en la referencia histórica, conservando las tres resoluciones para contrastar la consistencia de los resultados.

@@ -1,0 +1,52 @@
+DIAGNÓSTICO SOM 7x7
+
+Registros analizados: 58439
+Nodos: 49
+
+NODO MAYOR Hm0
+SOM_fila             0.000000
+SOM_columna          4.000000
+SOM_nodo             5.000000
+Hm0 [m]              3.645211
+Tm01 [s]            10.940492
+MWD_grados         237.228675
+windspeed            5.618844
+winddir_grados     189.441277
+N_registros       2911.000000
+Porcentaje           4.981263
+
+NODO MENOR Hm0
+SOM_fila            4.000000
+SOM_columna         4.000000
+SOM_nodo           33.000000
+Hm0 [m]             1.683525
+Tm01 [s]            7.154410
+MWD_grados        231.060422
+windspeed           7.573438
+winddir_grados    199.288157
+N_registros       298.000000
+Porcentaje          0.509933
+
+NODO MAYOR WINDSPEED
+SOM_fila            5.000000
+SOM_columna         1.000000
+SOM_nodo           37.000000
+Hm0 [m]             2.974590
+Tm01 [s]            6.572813
+MWD_grados        217.709797
+windspeed          13.943520
+winddir_grados    184.436671
+N_registros       703.000000
+Porcentaje          1.202964
+
+NODO MAYOR Tm01
+SOM_fila             0.000000
+SOM_columna          3.000000
+SOM_nodo             4.000000
+Hm0 [m]              3.339258
+Tm01 [s]            10.962457
+MWD_grados         227.636129
+windspeed            5.461934
+winddir_grados     221.117649
+N_registros       1884.000000
+Porcentaje           3.223874

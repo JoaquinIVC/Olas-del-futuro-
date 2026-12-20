@@ -1,0 +1,12 @@
+{
+  "model": "CMCC-CM",
+  "scenario": "Historical",
+  "grid": "5x5",
+  "n_records": 58439,
+  "qe": 1.517561826400845,
+  "te": 0.07707181847738667,
+  "occupied_nodes": 25,
+  "max_occupation_pct": 7.031263368640805,
+  "elapsed_seconds": 1.875265100010438,
+  "weights_sha256": "2bde7afae31e111c37b7c2c8b43b70418b875bf703476f7200387f28f8667e63"
+}

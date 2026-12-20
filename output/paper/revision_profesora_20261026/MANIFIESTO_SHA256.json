@@ -1,0 +1,390 @@
+{
+  "fecha": "2026-10-26",
+  "archivos": [
+    {
+      "ruta": "antecedentes_exploratorios/datos/33_acuerdo_multimodelo.csv",
+      "bytes": 9857,
+      "sha256": "6b44743a25f3c0c0bb64fe18bd7c359b9dda68f63b5b6cc9cc940220f9028f8b"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/33_cambios_por_modelo.csv",
+      "bytes": 81971,
+      "sha256": "93d072aa88d9855d9923f9b121106bee1747a3c511481fae093a12ecc33717f5"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/33_ensemble_cambios.csv",
+      "bytes": 23757,
+      "sha256": "527484663a30b528f3752f26f4657198810b194ce3f2c5e29128b733c56518d6"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/34_comparacion_Mid_End.csv",
+      "bytes": 29003,
+      "sha256": "1f051b58a13436fa12da006f400585ce936a5f441e22fcde9bd95b5b7f90b1e3"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/34_tabla_fisica_cambios.csv",
+      "bytes": 76493,
+      "sha256": "659b5b9eb5bb107992e7ecfefb67f990bd94430107d8828f50d75d010e65b1aa"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/35_cambios_por_modelo.csv",
+      "bytes": 174730,
+      "sha256": "bd75af598e9ee73f624575c9b2cb0d4a17ba6db16d024e7d8f951ad02729de5d"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/35_cobertura.csv",
+      "bytes": 1387,
+      "sha256": "709c777a60687f9274eff4b6b855a99c5dd99f90bc5c54514bc7db6e0d6566dc"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/35_ensamble_acuerdo.csv",
+      "bytes": 121534,
+      "sha256": "82b4aa04f8a727533029b7775ca547fc9431783d879d58eead08ef7b02ed34dc"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/36_cambios_mensuales_ensamble.csv",
+      "bytes": 235169,
+      "sha256": "7b4351b4c9346b9409a56a866b3c2d61ca387a3967d906828a0f8e8352de22fd"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/36_cambios_mensuales_por_modelo.csv",
+      "bytes": 949011,
+      "sha256": "99f478d0395907cd5fe79dd40c1ab6d037030797f8a03a180421f31b0af7a5dd"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/36_resumen_anual_modelo_nodo.csv",
+      "bytes": 191094,
+      "sha256": "a2c7ade95af4fee7a3c38405f13b8af755413255ceacf9947739ee07a9f21866"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/36_resumen_mensual_modelo_nodo.csv",
+      "bytes": 1931361,
+      "sha256": "5644d0ec2ee9f6b523d64b0222fdacd14ef34af3c4bb643fbf167d683b6fd0ba"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/datos/36_trazabilidad.json",
+      "bytes": 1243,
+      "sha256": "245cf0c1e1d15f66832340d10504394da0a9c53e7c7471f230a0f5b943e092f0"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/FIGURAS_OVERLEAF_BILINGUES.md",
+      "bytes": 7225,
+      "sha256": "27398d3f410f9a3de2b5f0dbc74521be8ec83b4dcf1163dc782b3ee293dadbd3"
+    },
+    {
+      "ruta": "antecedentes_exploratorios/RESULTADOS_TRES_MALLAS_BILINGUE.md",
+      "bytes": 5480,
+      "sha256": "4885a0765b7dfdd8057f8cbe4118c6476b5c41470b86ecb11bf8a32eb2038008"
+    },
+    {
+      "ruta": "AUDITORIA_INFORME.md",
+      "bytes": 3715,
+      "sha256": "0efdac758a1471cd1224ffdfab1c407bf1c2552ddf6daa05536ee5ecc727ebe6"
+    },
+    {
+      "ruta": "codigos/25_correlacion_variables_SOM.py",
+      "bytes": 4190,
+      "sha256": "ed34966607054f4ae874657ec6f561d42dbc926b770994a5a103c874df94310d"
+    },
+    {
+      "ruta": "codigos/27 PCA ponderado.py",
+      "bytes": 5258,
+      "sha256": "57f6845780738f3bf5df7a0c320d0fa76a22c5bec1f7ca4b87fa8f1cc3dbc16d"
+    },
+    {
+      "ruta": "codigos/28_SOM_PCA.py",
+      "bytes": 7647,
+      "sha256": "4dbeec4dfa0ebec2f7a957926649a14d33139d38006383f289cc51dd57a26e7e"
+    },
+    {
+      "ruta": "codigos/29 validar malla SOM.py",
+      "bytes": 8690,
+      "sha256": "2b8789a9b330482116bd1a14901180d6dd6c45023ed972b82d5e134fb2120609"
+    },
+    {
+      "ruta": "codigos/30 resultados SOM.py",
+      "bytes": 10713,
+      "sha256": "ef9d6b6e64e5e143a4c50c9606914e5029820eb11653d6fea7f5761d825676dc"
+    },
+    {
+      "ruta": "codigos/31_reconstruccion_temporal_final.py",
+      "bytes": 13329,
+      "sha256": "18892ad159181c1436498aaba85f0fa58e7a20542ac2c06ddf084680ee1567a9"
+    },
+    {
+      "ruta": "codigos/32 figuras entregaSOM.py",
+      "bytes": 3464,
+      "sha256": "a6b334b9f0916e3120ac1075f1993d34fa8e8b8c38bd9647e0c38bc06edb197b"
+    },
+    {
+      "ruta": "codigos/33_mapas_cambio_climatico_SOM.py",
+      "bytes": 13881,
+      "sha256": "4a9d49ff732bf80a8df8173c2122d4c221419536539c4fdc26d7c428906675f7"
+    },
+    {
+      "ruta": "codigos/34_interpretacion_fisica_SOM.py",
+      "bytes": 18309,
+      "sha256": "0e2b0dfa56e010c95b26c643389d8a2557afcf089bf759160aedc292435e442f"
+    },
+    {
+      "ruta": "codigos/35_persistencia_cambio_climatico_SOM.py",
+      "bytes": 17133,
+      "sha256": "73565855c4757d40c7dab47ce2b10c1a1655472c1cbce779ce74f057ab5c24f2"
+    },
+    {
+      "ruta": "codigos/36_variacion_anual_mensual_y_laminas_SOM.py",
+      "bytes": 25627,
+      "sha256": "e5e5c3e7fd24ba97309fbfaaa7787b5f4a95d6f7b266772c5c6992ee23084f13"
+    },
+    {
+      "ruta": "codigos/37_figuras_ingles_mallas_SOM.py",
+      "bytes": 15583,
+      "sha256": "f266f51b2f4b4de83efd3eb2da26846340ec81e74c21f048fa54b1a6aeaca23f"
+    },
+    {
+      "ruta": "codigos/38_figuras_informe_ingles_SOM.py",
+      "bytes": 10716,
+      "sha256": "47850689a5d003e81294aa5b238ea1af0672f0bb3b6c369b5875b333917e51ac"
+    },
+    {
+      "ruta": "codigos/39_persistencia_variacion_tres_mallas_SOM.py",
+      "bytes": 19185,
+      "sha256": "986b562e8a3543ae6df5c80100da7b64375a055746906e3feb44f712cd2bfb12"
+    },
+    {
+      "ruta": "codigos/40_paquete_figuras_bilingues.py",
+      "bytes": 23192,
+      "sha256": "8f7f8e84df6d3953aaa78a9bb5cdff47eb2947c180b3aab90ac1052ab117992a"
+    },
+    {
+      "ruta": "codigos/41_som_por_modelo_escenario.py",
+      "bytes": 21566,
+      "sha256": "a63fbfafa839aa1d3d7517fbe550fd01c0173d734a21d77614ffb4fc9befd176"
+    },
+    {
+      "ruta": "codigos/42_comparar_mapas_separados.py",
+      "bytes": 5861,
+      "sha256": "02ec1c79ad504880b03b25cc73d688851da44eaa1d98f8241dceb270c5aeaefd"
+    },
+    {
+      "ruta": "codigos/43_figuras_seleccionadas_som_separados.py",
+      "bytes": 7566,
+      "sha256": "ec5957c9bdcfc1c8b8c81fdd1325c0e0d40435b8857c9eb478f2864d59373310"
+    },
+    {
+      "ruta": "codigos/44_temporal_referencias_historicas.py",
+      "bytes": 17220,
+      "sha256": "581d27d1c6ec7a15fa2db7e4b21afe52c6e32c86d6d9a9f939f47ee3181526c9"
+    },
+    {
+      "ruta": "codigos/45_sintesis_entre_mallas_referencias_historicas.py",
+      "bytes": 11245,
+      "sha256": "72950e6b54b7a10a18de6b76fd6726848b453c0e5b2e7261eecc0ddebabed73c"
+    },
+    {
+      "ruta": "codigos/46_incertidumbre_redistribucion_historica.py",
+      "bytes": 8794,
+      "sha256": "9cfb07b87657e057f02f9053dac4544bc9bffe914e963a311d69e5925be87223"
+    },
+    {
+      "ruta": "evidencia/41_metricas_48_mapas.csv",
+      "bytes": 8540,
+      "sha256": "6a9326ed705829abff4e76cc7398c933fe2970d2cb4b99610d58d9c52412a2b2"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/37/37_traceability.json",
+      "bytes": 1465,
+      "sha256": "0e136624ddec4ecabc3963b938e50a787c66fa2871219125844f92f67832796b"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/39/39_traceability.json",
+      "bytes": 1279,
+      "sha256": "54e31cad72d2130cf893ed5061cbe56a74beb6b636b2aab2e5bbd54221c244da"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/10x10/comparaciones/41_acuerdo_referencia_multimodelo.csv",
+      "bytes": 4238,
+      "sha256": "9fa065931e60984fedaa41bf25cdd35c075c925c04cbe046f9818e9a055a8296"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/10x10/comparaciones/41_ensamble_referencia_multimodelo.csv",
+      "bytes": 23735,
+      "sha256": "caf8781401fc6d7147183dc7c32c99325fec710d895e50618117dafe82e2d3b3"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/10x10/comparaciones/41_frecuencias_referencia_multimodelo.csv",
+      "bytes": 79155,
+      "sha256": "b6f518bd8a2f252db4d81763f57628bbdffc716e2af0c8bfe9ba14ffc651a020"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/41_manifest.json",
+      "bytes": 641,
+      "sha256": "b6ec4a5d79097888989ac4b2fdc1f8fdebd13ce8f616a3a45b9422441a280bab"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/41_tamanos_subconjuntos.csv",
+      "bytes": 433,
+      "sha256": "76ccf6b64a701c6e9123d9b43ddc10129d0b341c61d718fca71e68c635dfe0d5"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/41_varianza_pca_historico.csv",
+      "bytes": 553,
+      "sha256": "b48e14de50f3475f19eac3f4c036d48271e1628546f1bc4089ce740d9bb607b2"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/comparacion_estructural/42_resumen_comparacion.csv",
+      "bytes": 4604,
+      "sha256": "45a1a0c0e479e93de072a5571feeda4b15748f615033a512e313cc48ec81ecbd"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/comparacion_estructural/42_trazabilidad.json",
+      "bytes": 418,
+      "sha256": "01dacaf3a5468e62360b2962ac7a61e83873204bff29ff3b1ce1ae50838b30df"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/figuras_seleccionadas_es/43_nodos_referencia_historica_seleccionados.csv",
+      "bytes": 1666,
+      "sha256": "998e58a2b0117468d813fc9b4a54920128bf460142bdc74aa21996745fb72735"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/41/figuras_seleccionadas_es/43_trazabilidad.json",
+      "bytes": 321,
+      "sha256": "30a227aafdf98e44c12432b5e77e805185576dc8fddd9912cde2ed4c1ba56977"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/44/10x10/multimodelo/44_acuerdo_mensual.csv",
+      "bytes": 244337,
+      "sha256": "eb97ff65824017ee4bd4b60d2a133d042ca28dc3ef8118745509657627e7e0ca"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/44/10x10/multimodelo/44_acuerdo_persistencia.csv",
+      "bytes": 99677,
+      "sha256": "4b226d6f4a078e706027d53c69b991a67258baf935d33153b07f430ee940f35c"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/44/44_lectura_resultados.md",
+      "bytes": 3851,
+      "sha256": "335e27d4d3ba6e90e000afcc3a1bb7de90432d86cff45efb6594668e88cfb4cf"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/44/44_trazabilidad.json",
+      "bytes": 3274,
+      "sha256": "9b3976691623345f624e905f0c7bcd24c362c3a26b2ce6359796aeb26ca11f01"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_cambios_persistencia_global_modelo.csv",
+      "bytes": 1942,
+      "sha256": "0d86d8d672bc574e410833387d2561febc0cbbc4d1c69f26bfdc5b315e367bf5"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_distancia_anual_historico_modelo.csv",
+      "bytes": 44257,
+      "sha256": "443e4c0866101d197ee1a521a9b42eea0a080ab8423129df17d7a50658241955"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_lectura_resultados.md",
+      "bytes": 3803,
+      "sha256": "0e996a8b99a4dbbb0365e911e492760b3d94e8475fecead2f96dda0075af6410"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_persistencia_global_modelo.csv",
+      "bytes": 3237,
+      "sha256": "3f33f6a5e6acc2c4a93e1d7b1bfe8e616fe4fbfa4f8d6610b7b9cf9c56bc458d"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_redistribucion_entre_mallas.png",
+      "bytes": 96120,
+      "sha256": "86c0a364bdd360e2a838712cf12fb4174919c0cc2483258c845bb9da736974a0"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_redistribucion_mensual_modelo.csv",
+      "bytes": 16373,
+      "sha256": "4bb98c48654da28b78cc2af18ca219c429cb38f73f28089d819657c77dd17cef"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_redistribucion_modelo.csv",
+      "bytes": 1570,
+      "sha256": "06e7164371197f7d4d1c209319b9590963f5520e5b57f5228890fcad39a94500"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_resumen_anual_modelo.csv",
+      "bytes": 4583,
+      "sha256": "580948252d2926488bf35606d45fc716b9ef51107356ac692a6536150515b4e2"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_resumen_mensual_mallas.csv",
+      "bytes": 5249,
+      "sha256": "2d434f153a9364fb31bced1ae597509e5e208cff3285a58c91525556b68554ff"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_resumen_persistencia_mallas.csv",
+      "bytes": 476,
+      "sha256": "62c5e538467ebce5a12dde2cc5e0df45a2e5a4363b60d620bb4742fde472a7b8"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_resumen_redistribucion_mallas.csv",
+      "bytes": 540,
+      "sha256": "456351c5484275f5794ea29a1cdab91d529d72227fdb96e3abf17cefdcd0c9c1"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/45/45_trazabilidad.json",
+      "bytes": 2829,
+      "sha256": "b04d94d875dbcefc369eea81634b552aaa7057f3014070e51b653f42dfc531d2"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/46/46_contraste_observado_modelo.csv",
+      "bytes": 540,
+      "sha256": "2bd517e1211488bc5291477a5d34040996ce20fd09d9e9fc097286d9005d501f"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/46/46_intervalos_media_modelos.csv",
+      "bytes": 1211,
+      "sha256": "eb0a3edd80101970e440a4bf862df33f2ed77d5ad43337df610bca208a56632b"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/46/46_intervalos_modelo.csv",
+      "bytes": 3816,
+      "sha256": "adca8a80967a802760172a0c23bae11599d28ba406d9e157606ce068e503c98a"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/46/46_lectura_resultados.md",
+      "bytes": 4056,
+      "sha256": "c5c21175d80b811740d276c4626d435cad64ca8cd29f798727d028c0bbf85f7d"
+    },
+    {
+      "ruta": "evidencia/data/processed/som/46/46_trazabilidad.json",
+      "bytes": 1520,
+      "sha256": "d971821ffffcbe07b27da48452579a6f51d485e54b884af9e0d7af78755d6cbe"
+    },
+    {
+      "ruta": "herramientas_figuras_ingles/crear_laminas_figuras_ingles.py",
+      "bytes": 12581,
+      "sha256": "173e8f84417246dabd8252fcda60ee7e0d13b92af177663be01c3e3d714ddc93"
+    },
+    {
+      "ruta": "herramientas_figuras_ingles/crear_laminas_temporales_tres_mallas.py",
+      "bytes": 6985,
+      "sha256": "6156952d17bb24acafe73bd45555397a90c6036a1b120f2b1d68a58b71217111"
+    },
+    {
+      "ruta": "informe/Tesis_Joaquin_oleaje_incertidumbre_20261026.pdf",
+      "bytes": 8185895,
+      "sha256": "ef3655bb3ed18a5cd2f815010e4cbf1b87ab0a03aeb3f7ba56f469bbb956aab6"
+    },
+    {
+      "ruta": "README.md",
+      "bytes": 4371,
+      "sha256": "8be767734290235817128d27d58a7314c765e704e6dbaeeaa12ec8de10f7eff7"
+    },
+    {
+      "ruta": "requirements.txt",
+      "bytes": 167,
+      "sha256": "1d69534de8f8a3f29994fe59495a48e40141753e4f27a4afe9f2762d29036e86"
+    },
+    {
+      "ruta": "verificar_paquete.py",
+      "bytes": 755,
+      "sha256": "a2455314632ee66d9a3fafc865f061d8729a02540b48ae8f2fb3999325b73615"
+    }
+  ]
+}

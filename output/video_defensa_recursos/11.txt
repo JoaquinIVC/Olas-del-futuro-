@@ -1,0 +1,1 @@
+Aquí vemos el cambio medio de frecuencia entre End e Historical, en puntos porcentuales. En rojo aparecen los estados que ganan frecuencia —como la zona del nodo 28— y en azul los que la pierden, destacando la caída marcada en la esquina inferior izquierda, especialmente en el nodo 91. Esto refleja una redistribución entre estados más que un aumento o caída uniforme del oleaje.

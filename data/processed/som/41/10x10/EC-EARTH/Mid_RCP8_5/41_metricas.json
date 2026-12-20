@@ -1,0 +1,12 @@
+{
+  "model": "EC-EARTH",
+  "scenario": "Mid RCP8.5",
+  "grid": "10x10",
+  "n_records": 58439,
+  "qe": 1.3445451669670418,
+  "te": 0.04779342562329951,
+  "occupied_nodes": 100,
+  "max_occupation_pct": 3.201629049093927,
+  "elapsed_seconds": 2.501504899992142,
+  "weights_sha256": "7b9f8d936a43d0f3604b41542c5ddfd54902a84b146da2e4fc5e8e2c508530a7"
+}

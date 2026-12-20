@@ -1,0 +1,1 @@
+Como trabajo futuro, propongo primero validar los metadatos y contrastar las simulaciones con mediciones locales. Luego, aplicar este mismo protocolo en otros puntos geográficos y escenarios climáticos, y vincular los estados del SOM con criterios físicos definidos para estudiar marejadas y eventos extremos.

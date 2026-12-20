@@ -1,0 +1,12 @@
+{
+  "model": "CMCC-CM",
+  "scenario": "End RCP8.5",
+  "grid": "5x5",
+  "n_records": 58432,
+  "qe": 1.3677954831767398,
+  "te": 0.06854121029572836,
+  "occupied_nodes": 25,
+  "max_occupation_pct": 6.383488499452355,
+  "elapsed_seconds": 1.8896532999933697,
+  "weights_sha256": "1677b5dcb80a7e78c97e420b235ff82030f5f6e436356e5d54a469b7ed84ffe2"
+}

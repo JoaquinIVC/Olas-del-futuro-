@@ -1,0 +1,38 @@
+{
+  "script_sha256": "f266f51b2f4b4de83efd3eb2da26846340ec81e74c21f048fa54b1a6aeaca23f",
+  "source_sha256": "512c1c818757948a4e881f28b8105948c66e0a613f8b0ec74671a339325e2c1d",
+  "pca_components_sha256": "2a825cc08f572a443c834bf5994ab47c0db198f40cfe7f35d5784dd936c64b2e",
+  "pca_center_sha256": "aaf841c545fee36ce41b89c45d045a5a685c4fad22906e4c3dc1aab8b236cc6e",
+  "preprocessing_sha256": "bbc06ef2bbbc2879371bfcb9b3abb3d4883bf8d5078725f93c4f04d72e480739",
+  "valid_records": 876551,
+  "trained_new_soms": false,
+  "grids": {
+    "5x5": {
+      "weights_sha256": "09d2f3ddccb67caa6a9f8e138854fdf13b1ad0235c2ba8c1cf9f5c5982311376",
+      "occupied_nodes": 25,
+      "frequency_maps": 15,
+      "model_change_maps": 10,
+      "ensemble_change_maps": 2,
+      "agreement_maps": 6,
+      "validated_against": "code 29"
+    },
+    "7x7": {
+      "weights_sha256": "45a5c351b0ff05ca93890f75d93f0e12eda8d9ef8cc6ad8878c8b97fa4ff4e5c",
+      "occupied_nodes": 49,
+      "frequency_maps": 15,
+      "model_change_maps": 10,
+      "ensemble_change_maps": 2,
+      "agreement_maps": 6,
+      "validated_against": "code 29"
+    },
+    "10x10": {
+      "weights_sha256": "141716d5c443f4f3f94096445e3a33d119dc7a81dd5908057371cf83f8a4dc1f",
+      "occupied_nodes": 100,
+      "frequency_maps": 15,
+      "model_change_maps": 10,
+      "ensemble_change_maps": 2,
+      "agreement_maps": 6,
+      "validated_against": "codes 29 and 33"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": "Access1.0",
+  "scenario": "Historical",
+  "grid": "10x10",
+  "n_records": 58439,
+  "qe": 1.4043272248268177,
+  "te": 0.03593490648368384,
+  "occupied_nodes": 100,
+  "max_occupation_pct": 3.311144954568011,
+  "elapsed_seconds": 2.4095377000048757,
+  "weights_sha256": "374c9ef6ad6e827dc14455a68da090a056124d819604b989f5e75967f1a08b3a"
+}

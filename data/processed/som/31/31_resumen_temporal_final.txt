@@ -1,0 +1,47 @@
+RECONSTRUCCIÓN TEMPORAL FINAL DEL SOM
+
+Registros analizados: 876551
+Modelos: 5
+Escenarios: 3
+Nodos SOM: 100
+Períodos continuos: 392497
+Saltos temporales != 3 h: 9
+
+PERSISTENCIA POR ESCENARIO
+
+ escenario  N_periodos  persistencia_media_h  persistencia_mediana_h  persistencia_max_h
+End RCP8.5      131414              6.669609                     6.0                 108
+Historical      130440              6.720216                     6.0                 126
+Mid RCP8.5      130643              6.709797                     6.0                 201
+
+10 PERÍODOS MÁS LARGOS
+
+   modelo  escenario              inicio                 fin  SOM_nodo  N_registros  horas_representadas  Hm0_medio  Hm0_max  windspeed_medio
+MRI-CGCM3 Mid RCP8.5 2045-01-19 12:00:00 2045-01-27 18:00:00         1           67                  201   2.282612 2.604279         6.735735
+MRI-CGCM3 Mid RCP8.5 2028-11-10 21:00:00 2028-11-18 06:00:00         1           60                  180   1.429966 1.741776         4.459274
+ EC-EARTH Historical 2003-12-15 06:00:00 2003-12-20 09:00:00        31           42                  126   2.822188 2.841990        12.096736
+ EC-EARTH Historical 2002-05-02 15:00:00 2002-05-07 12:00:00         1           40                  120   1.652975 1.833962         4.661147
+Access1.0 Historical 1992-08-11 12:00:00 1992-08-16 03:00:00       100           38                  114   4.222841 4.789789        12.968387
+  CMCC-CM Historical 1998-01-23 06:00:00 1998-01-27 18:00:00         1           37                  111   2.135303 2.904898         3.806894
+ EC-EARTH Historical 2003-12-25 00:00:00 2003-12-29 09:00:00        82           36                  108   2.907663 2.950290        11.153751
+  CMCC-CM End RCP8.5 2094-12-12 15:00:00 2094-12-17 00:00:00         1           36                  108   1.697840 2.013246         5.855635
+   MIROC5 End RCP8.5 2091-01-06 18:00:00 2091-01-11 03:00:00         1           36                  108   2.600260 3.063486         7.055996
+Access1.0 Historical 2003-02-17 06:00:00 2003-02-21 15:00:00         1           36                  108   1.876963 2.035926         5.351997
+
+5 MAYORES AUMENTOS END VS HISTORICAL
+
+ SOM_nodo  End RCP8.5  Historical  Mid RCP8.5  Delta_Mid_vs_Historical  Delta_End_vs_Historical
+       71    2.206668    1.698865    1.969912                 0.271046                 0.507802
+       61    2.185104    1.759784    1.971964                 0.212181                 0.425320
+        5    1.854121    1.432605    1.788182                 0.355577                 0.421516
+        4    1.218510    0.820343    0.973320                 0.152977                 0.398168
+        3    1.117538    0.722121    0.803913                 0.081793                 0.395418
+
+5 MAYORES DISMINUCIONES END VS HISTORICAL
+
+ SOM_nodo  End RCP8.5  Historical  Mid RCP8.5  Delta_Mid_vs_Historical  Delta_End_vs_Historical
+      100    0.574685    1.433632    1.082152                -0.351480                -0.858947
+       80    0.650329    1.360393    1.174212                -0.186180                -0.710064
+       99    0.635611    1.299817    0.959288                -0.340529                -0.664206
+       70    0.784844    1.425418    1.310080                -0.115338                -0.640574
+       98    0.894373    1.419258    1.097894                -0.321364                -0.524885

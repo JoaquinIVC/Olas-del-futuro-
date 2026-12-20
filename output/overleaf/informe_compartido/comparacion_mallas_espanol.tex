@@ -1,0 +1,85 @@
+\section{Sensibilidad de los resultados a la resolución del SOM}
+\label{es:sec:tres_mallas}
+
+Los códigos 37 y 39 amplían la comparación a las mallas $5\times5$, $7\times7$ y $10\times10$. Se reutilizaron los pesos ya entrenados y validados por el código 29, junto con el PCA fijado previamente. No se entrenaron SOM nuevos ni se modificaron las comparaciones climáticas dentro de cada malla. En cada una, Histórico, Medio RCP8.5 y Fin RCP8.5 se asignan a los mismos prototipos de esa malla; los nodos de mallas distintas no se consideran equivalentes.
+
+\begin{table}[H]
+\centering\small
+\caption{Validación y resumen temporal de las tres mallas. Los períodos son el total reconstruido para cada ventana considerando los cinco modelos. La duración global se calcula como tres horas por registro válido dividido por el número de períodos; no corresponde a un efecto climático entre mallas. Fuentes: códigos 29, 37 y 39.}
+\label{es:tab:tres_mallas_resumen}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Malla & QE & TE & Nodos ocupados & Períodos Hist. & Medio & Fin & Duración Hist./Medio/Fin (h) \\
+\midrule
+$5\times5$ & 1,583845 & 0,107930 & 25/25 & 80.229 & 80.092 & 80.815 & 10,926 / 10,945 / 10,846 \\
+$7\times7$ & 1,505137 & 0,049562 & 49/49 & 102.779 & 103.020 & 103.939 & 8,529 / 8,509 / 8,433 \\
+$10\times10$ & 1,445573 & 0,032880 & 100/100 & 130.440 & 130.643 & 131.414 & 6,720 / 6,710 / 6,670 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Las tres mallas tienen todos sus nodos ocupados. Entre las alternativas evaluadas, $10\times10$ mantiene los menores QE y TE, como se indicó en la selección metodológica. Al aumentar la cantidad de nodos, la serie se divide en más estados y aparecen más transiciones, por lo que las duraciones globales disminuyen. Esa diferencia de duración entre mallas es una consecuencia de la resolución del clasificador y no se interpreta como cambio climático. Los contrastes de persistencia se calculan dentro de una misma malla.
+
+\subsection{Acuerdo entre modelos según la malla}
+La Tabla~\ref{es:tab:acuerdo_tres_mallas} resume cuántos nodos muestran acuerdo unánime (5/5) o acuerdo de al menos cuatro modelos en el signo del cambio medio. Estos conteos son descriptivos. No se comparan como proporciones de prototipos físicos equivalentes, porque cada resolución divide de manera distinta el espacio de estados.
+
+\begin{table}[H]
+\centering
+\caption{Número de nodos con acuerdo de signo entre los cinco modelos. El denominador de nodos depende de la malla; el acuerdo no es una prueba de significancia. Fuente: código 37.}
+\label{es:tab:acuerdo_tres_mallas}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Malla & Medio 5/5 & Medio $\geq4/5$ & Fin 5/5 & Fin $\geq4/5$ \\
+\midrule
+$5\times5$ & 12 & 14 & 12 & 18 \\
+$7\times7$ & 16 & 29 & 19 & 33 \\
+$10\times10$ & 20 & 58 & 36 & 69 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Persistencia y variación anual/mensual}
+El código 39 repitió los resúmenes de persistencia y las agregaciones anual y mensual sobre las asignaciones de cada malla. La Figura~\ref{es:fig:anual_5x5} muestra los nodos 8, 20 y 19 de la malla $5\times5$; la Figura~\ref{es:fig:anual_7x7}, los nodos 19, 49 y 47 de $7\times7$; y la Figura~\ref{es:fig:anual_10x10}, los nodos 71, 100 y 80 de $10\times10$. En cada resolución se seleccionaron los mayores cambios medios Fin--Histórico sin repetir nodos. Los identificadores no representan el mismo prototipo entre mallas.
+
+Los períodos reconstruidos suman 241.136 para $5\times5$, 309.738 para $7\times7$ y 392.497 para $10\times10$. En esta última malla, los períodos coinciden uno a uno con el código 31 y sus resúmenes reproducen los códigos 35 y 36. La disminución de duración típica al refinar la malla debe leerse como mayor resolución de estados. La comparación climática se hace dentro de cada tamaño; ni estas diferencias ni el acuerdo 5/5 constituyen pruebas de significancia estadística.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=.94\textwidth,height=.74\textheight,keepaspectratio]{mallas_espanol/39_annual_selected_5x5.png}
+\caption{Frecuencia anual de los tres nodos seleccionados de la malla $5\times5$ para cada ventana de 20 años. Las líneas tenues representan modelos individuales y la gruesa, la media de cinco modelos. Las ventanas no forman una serie temporal continua. Fuente: código 39.}
+\label{es:fig:anual_5x5}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=.94\textwidth,height=.74\textheight,keepaspectratio]{mallas_espanol/39_monthly_selected_5x5.png}
+\caption{Ciclo mensual de frecuencia para los tres nodos seleccionados de la malla $5\times5$. La línea muestra la media de cinco modelos y la banda su rango mínimo--máximo, no un intervalo de confianza. Fuente: código 39.}
+\label{es:fig:mensual_5x5}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=.94\textwidth,height=.74\textheight,keepaspectratio]{mallas_espanol/39_annual_selected_7x7.png}
+\caption{Frecuencia anual de los tres nodos seleccionados de la malla $7\times7$ para cada ventana de 20 años. Las líneas tenues representan modelos individuales y la gruesa, la media de cinco modelos. Las ventanas no forman una serie temporal continua. Fuente: código 39.}
+\label{es:fig:anual_7x7}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=.94\textwidth,height=.74\textheight,keepaspectratio]{mallas_espanol/39_monthly_selected_7x7.png}
+\caption{Ciclo mensual de frecuencia para los tres nodos seleccionados de la malla $7\times7$. La línea muestra la media de cinco modelos y la banda su rango mínimo--máximo, no un intervalo de confianza. Fuente: código 39.}
+\label{es:fig:mensual_7x7}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=.94\textwidth,height=.74\textheight,keepaspectratio]{mallas_espanol/39_annual_selected_10x10.png}
+\caption{Frecuencia anual de los tres nodos seleccionados de la malla $10\times10$ para cada ventana de 20 años. Las líneas tenues representan modelos individuales y la gruesa, la media de cinco modelos. Las ventanas no forman una serie temporal continua. Fuente: código 39.}
+\label{es:fig:anual_10x10}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=.94\textwidth,height=.74\textheight,keepaspectratio]{mallas_espanol/39_monthly_selected_10x10.png}
+\caption{Ciclo mensual de frecuencia para los tres nodos seleccionados de la malla $10\times10$. La línea muestra la media de cinco modelos y la banda su rango mínimo--máximo, no un intervalo de confianza. Fuente: código 39.}
+\label{es:fig:mensual_10x10}
+\end{figure}
+
+La comprobación de robustez entre mallas se limita aquí a validar asignaciones, frecuencias, acuerdo y resúmenes temporales. No se afirma que un nodo específico represente el mismo estado físico en resoluciones distintas. Para establecer esa correspondencia habría que emparejar explícitamente prototipos o compararlos mediante sus propiedades físicas.

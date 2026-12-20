@@ -1,0 +1,159 @@
+\clearpage
+\section{Avance posterior al Hito 1: comparación climática del SOM común}
+\label{sec:avance_climatico}
+\subsection{Pregunta de trabajo y continuidad metodológica}
+Esta sección documenta la primera comparación climática realizada tras el Hito 1. Los códigos 33--35 reutilizaron el SOM global y sus asignaciones BMU para estudiar cómo cambia la ocurrencia de sus estados entre Historical (1985--2004), Mid RCP8.5 (2026--2045) y End RCP8.5 (2081--2100). Se mantuvieron la numeración de nodos 1--100 y la orientación de la malla.
+
+En este experimento exploratorio, un mismo nodo representa el mismo prototipo para los cinco modelos y tres escenarios. Sus identificadores no se equiparan con los de las referencias Historical del análisis principal.
+
+\subsection{Frecuencias, diferencias y ensamble}
+Para el modelo $m$, escenario $s$ y nodo $k$, la frecuencia porcentual se define como
+\[
+f_{m,s,k}=100\frac{N_{m,s,k}}{N_{m,s}}, \qquad
+\Delta f_{m,s,k}=f_{m,s,k}-f_{m,H,k},
+\]
+donde $H$ corresponde a Historical y los denominadores incluyen únicamente registros válidos. Por ello, las frecuencias de los 100 nodos suman 100\,\% dentro de cada modelo y escenario, y sus diferencias suman cero. Los nueve registros con Hm0 faltante siguen excluidos, sin interpolación.
+
+El cambio del ensamble es la media aritmética de los cinco cambios por modelo:
+\[
+\overline{\Delta f}_{s,k}=\frac{1}{5}\sum_{m=1}^{5}\Delta f_{m,s,k}.
+\]
+Todos los modelos reciben el mismo peso. Esta definición se distingue de agrupar todos los registros en una única frecuencia global. Los cambios se expresan en puntos porcentuales (pp), no en porcentajes relativos a la frecuencia histórica.
+
+Las Figuras~\ref{fig:avance_mid} y~\ref{fig:avance_end} utilizan una escala común y simétrica, centrada en cero. El rojo representa aumento y el azul disminución de la frecuencia de cada estado. Los números dentro de las celdas corresponden a nodos SOM, no a posiciones geográficas.
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.64\textheight,keepaspectratio]{avance_cambio_Mid.pdf}
+\caption{Cambio medio de frecuencia Mid RCP8.5 menos Historical. Media con igual peso para los cinco modelos; unidades en pp. \textit{Lectura:} Se calcula el cambio de cada modelo y nodo frente a Historical antes de promediar. Los colores muestran redistribución de estados, no un aumento uniforme de la altura de ola. Fuente: código 33.}\label{fig:avance_mid}
+\end{figure}
+\clearpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.64\textheight,keepaspectratio]{avance_cambio_End.pdf}
+\caption{Cambio medio de frecuencia End RCP8.5 menos Historical. Se mantiene la misma escala de la Figura~\ref{fig:avance_mid}. \textit{Lectura:} El nodo 71 gana frecuencia y el 100 la pierde en la media de modelos. Cambia la ocurrencia de estos estados, no el valor físico de sus prototipos. Fuente: código 33.}\label{fig:avance_end}
+\end{figure}
+\subsection{Acuerdo multimodelo y dispersión}
+Por nodo se cuenta cuántos modelos muestran aumento, disminución o cambio nulo. El código 33 utiliza una tolerancia numérica de $10^{-12}$ pp para el cero, que no constituye un umbral de relevancia física. El acuerdo con el signo de la media se acompaña de la desviación estándar muestral y del rango mínimo--máximo de los cinco cambios.
+
+El acuerdo unánime se observa en 20 nodos en Mid y 36 en End. Al considerar al menos cuatro modelos, los conteos son 58 y 69 nodos, respectivamente. Este incremento agregado no implica que la concordancia aumente en cada nodo. La Figura~\ref{fig:avance_acuerdo} permite distinguir un cambio medio acompañado por los cinco modelos de otro con mayor discrepancia.
+
+\begin{tcolorbox}[colback=azulclaro,colframe=azul,title=Cómo interpretar el acuerdo]
+El acuerdo de signo es una descripción de la concordancia entre los cinco modelos. No demuestra significancia estadística ni presupone independencia de los modelos. El rango entre modelos tampoco es un intervalo de confianza.
+\end{tcolorbox}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.64\textheight,keepaspectratio]{avance_acuerdo_End.pdf}
+\caption{Número de modelos que comparten el signo del cambio medio en End. El color indica concordancia y no magnitud; debe leerse junto al mapa de cambios. \textit{Lectura:} Un valor 5 indica que los cinco modelos coinciden en la dirección del cambio; no constituye una prueba de significancia estadística. Fuente: código 33.}\label{fig:avance_acuerdo}
+\end{figure}
+\begin{table}[H]
+\centering\small
+\caption{Cinco mayores aumentos y cinco mayores disminuciones del ensamble en End, junto con su respuesta en Mid. El acuerdo corresponde al signo de la media.}\label{tab:cambios_avance}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Nodo & $\Delta$ Mid [pp] & Acuerdo & $\Delta$ End [pp] & Acuerdo \\
+\midrule
+71 & 0,271 & 4/5 & 0,508 & 4/5 \\
+61 & 0,212 & 4/5 & 0,425 & 4/5 \\
+5 & 0,356 & 5/5 & 0,422 & 5/5 \\
+4 & 0,153 & 4/5 & 0,398 & 5/5 \\
+3 & 0,082 & 4/5 & 0,395 & 5/5 \\
+100 & -0,351 & 5/5 & -0,859 & 5/5 \\
+80 & -0,186 & 5/5 & -0,710 & 5/5 \\
+99 & -0,341 & 5/5 & -0,664 & 5/5 \\
+70 & -0,115 & 5/5 & -0,641 & 5/5 \\
+98 & -0,321 & 5/5 & -0,525 & 5/5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+El nodo 71 presenta el mayor aumento medio en End ($+0{,}508$ pp), pero el cambio varía entre $-0{,}356$ y $+1{,}464$ pp. MIROC5 disminuye su frecuencia, mientras Access1.0, CMCC-CM, EC-EARTH y MRI-CGCM3 la aumentan. El nodo 61 presenta la misma discrepancia de signo de MIROC5. En contraste, los nodos 3, 4 y 5 aumentan en los cinco modelos en End.
+
+Un cambio medio apreciable también puede coexistir con menor acuerdo: el nodo 1 aumenta $0{,}310$ pp en Mid, con tres modelos que aumentan y dos que disminuyen. El nodo 50 disminuye $0{,}226$ pp en End, igualmente con acuerdo de tres modelos. Por tanto, la magnitud de la media debe examinarse junto con su dispersión y concordancia.
+
+\section{Interpretación física de los estados que cambian}
+\label{sec:interpretacion_avance}
+El código 34 cruza las tablas de cambio con los prototipos físicos del código 30. La selección descriptiva reúne los cinco mayores aumentos y disminuciones de cada horizonte y los tres cambios de mayor magnitud con acuerdo de tres modelos o menos. La unión contiene 18 nodos; las tablas completas mantienen los 100 para no restringir el análisis a los ejemplos destacados.
+
+Los valores de la Tabla~\ref{tab:prototipos_avance} son propiedades de los prototipos reconstruidos del SOM común. No son medias observadas dentro de cada escenario ni umbrales de eventos extremos.
+\begin{table}[H]
+\centering\small
+\caption{Características de los prototipos con mayores cambios en End. Windspeed conserva la escala original: su unidad está pendiente de confirmación. Fuente: códigos 30 y 34.}\label{tab:prototipos_avance}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Nodo & Hm0 [m] & Tpeak [s] & Tm01 [s] & windspeed & winddir [$^\circ$] \\
+\midrule
+71 & 3,19 & 13,51 & 7,59 & 11,25 & 185,1 \\
+61 & 3,11 & 13,80 & 7,78 & 10,72 & 186,2 \\
+5 & 3,38 & 15,57 & 9,67 & 9,52 & 189,5 \\
+4 & 2,95 & 16,48 & 9,28 & 9,28 & 193,1 \\
+3 & 2,53 & 17,31 & 8,95 & 8,57 & 198,1 \\
+100 & 3,55 & 12,55 & 7,49 & 12,45 & 345,2 \\
+80 & 3,08 & 13,61 & 8,79 & 8,24 & 325,5 \\
+99 & 3,03 & 12,47 & 7,27 & 11,26 & 342,2 \\
+70 & 2,73 & 13,62 & 9,44 & 5,61 & 306,5 \\
+98 & 2,26 & 12,20 & 7,06 & 9,21 & 324,7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\subsection{Estados que ganan frecuencia}
+Los nodos 3--5 tienen Hm0 de 2,53--3,38 m, Tpeak de 15,57--17,31 s y Tm01 de 8,95--9,67 s. Su aumento en End es unánime. Los nodos 61 y 71 representan otra combinación: Hm0 de 3,11--3,19 m, Tpeak de 13,51--13,80 s y Tm01 de 7,59--7,78 s, con valores de windspeed de 10,72--11,25 en la escala original. Respecto de los nodos 3--5, estos últimos combinan períodos más cortos con valores mayores de windspeed.
+
+Los principales aumentos, por tanto, no representan un único cambio hacia períodos más largos o más cortos. Se trata de ganancias de frecuencia de combinaciones físicas distintas.
+
+\subsection{Estados que pierden frecuencia}
+Los nodos 100, 80, 99, 70 y 98 presentan las cinco mayores disminuciones en End, todas con acuerdo de cinco modelos. Sus prototipos abarcan Hm0 de 2,26--3,55 m y Tm01 de 7,06--9,44 s. Los ángulos winddir se sitúan entre 306,5 y 345,2 grados, mientras que en los nodos 3--5 se sitúan entre 189,5 y 198,1 grados. Esta diferencia describe combinaciones angulares distintas, sin atribuir procedencia o causas atmosféricas.
+
+Los intervalos de Hm0 de los estados que ganan y pierden frecuencia se solapan. En consecuencia, los resultados no permiten afirmar que todo el oleaje aumenta o disminuye: describen una redistribución entre estados multivariados.
+
+\subsection{Continuidad y diferencias entre Mid y End}
+De los 100 nodos, 72 mantienen el signo del cambio medio entre Mid y End; 60 de esos 72 muestran mayor magnitud absoluta en End. Los otros 28 cambian de signo, algunos con diferencias cercanas a cero. Estos resultados comparan ventanas temporales: no demuestran una tendencia continua entre ellas.
+
+La unidad de windspeed y la convención de las direcciones como ``desde donde viene'' o ``hacia donde va'' siguen pendientes de confirmación en los metadatos originales. Por ello se conservan los valores originales y no se promedian ángulos linealmente ni se asignan etiquetas de tormenta, swell o marejada.
+
+\section{Persistencia por modelo y escenario}
+\label{sec:persistencia_avance}
+\subsection{Relación entre frecuencia, número de períodos y duración}
+El código 35 reutiliza los 392.497 períodos continuos del código 31. Un período es una secuencia del mismo nodo dentro de una combinación modelo--escenario, sin saltos distintos de 3 h. Su duración representada es $D=3N$ horas, donde $N$ es el número de registros: un único registro representa 3 h aunque la diferencia entre fecha final e inicial sea cero.
+
+Se comparan la duración media, la mediana y el número de períodos por año. Este último es el número total de períodos dividido por los 20 años calendario de cada ventana; no constituye todavía un análisis de variabilidad interanual. Los períodos que cruzan un año no se dividen artificialmente.
+
+Para cada modelo, escenario y nodo se verifica la identidad
+\[
+f=100\frac{P\,\overline{D}}{H_{\text{válidas}}},
+\]
+donde $P$ es el número de períodos, $\overline{D}$ su duración media y $H_{\text{válidas}}$ las horas representadas por todos los registros válidos de la ventana. Esta identidad permite leer conjuntamente cambios en número y duración; no debe aplicarse reemplazando cada factor por su media multimodelo.
+
+El ensamble promedia las estadísticas de cada modelo con igual peso. En particular, la media de cinco medianas no es la mediana de todos los períodos agrupados. En las tablas de acuerdo del código 35 se distinguen aumento, disminución y cambio nulo con una tolerancia numérica de $10^{-10}$ en la unidad de cada métrica.
+\begin{table}[H]
+\centering\small
+\caption{Número de períodos y duración media: promedios de los cinco modelos. El acuerdo se refiere al signo de cada cambio medio. Fuente: código 35.}\label{tab:persistencia_avance}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Nodo & Métrica & Historical & End & $\Delta$ & Acuerdo \\
+\midrule
+71 & Períodos/año & 15,13 & 18,05 & 2,92 & 4/5 \\
+71 & Duración media [h] & 9,77 & 10,29 & 0,52 & 4/5 \\
+100 & Períodos/año & 7,11 & 3,33 & -3,78 & 5/5 \\
+100 & Duración media [h] & 18,38 & 14,51 & -3,87 & 5/5 \\
+5 & Períodos/año & 15,59 & 19,52 & 3,93 & 5/5 \\
+5 & Duración media [h] & 7,96 & 8,21 & 0,24 & 4/5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\subsection{Interpretación de los casos destacados}
+En el nodo 100, el número de períodos por año pasa de 7,11 a 3,33 y la duración media de 18,38 a 14,51 h entre Historical y End. Ambas medidas disminuyen en los cinco modelos. Su pérdida de frecuencia se acompaña, por tanto, de menos períodos observados y de menor duración media. En Mid ya disminuye el número de períodos en los cinco modelos, pero el cambio de duración media todavía no es unánime.
+
+En el nodo 71, el promedio de períodos por año aumenta de 15,13 a 18,05 y la duración media de 9,77 a 10,29 h. Ambas medidas aumentan en cuatro modelos, pero discrepan modelos diferentes: MIROC5 tiene menos períodos pese a una duración media mayor, mientras Access1.0 tiene más períodos pese a una duración media menor. No corresponde atribuir la respuesta del ensamble a un comportamiento idéntico de los cinco modelos.
+
+En el nodo 5, los períodos por año aumentan de 15,59 a 19,52 con acuerdo unánime. La duración media pasa de 7,96 a 8,21 h y aumenta en cuatro modelos, mientras que las medianas permanecen en 6 h en los cinco. Una mediana invariante no implica que toda la distribución de duraciones permanezca igual.
+\clearpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.77\textheight,keepaspectratio]{avance_persistencia.pdf}
+\caption{Cambios por horizonte para tres nodos destacados. Los rombos son medias de cinco modelos y los segmentos muestran mínimo--máximo entre modelos, no intervalos de confianza. \textit{Lectura:} La frecuencia puede cambiar por el número de períodos continuos, por su duración o por ambos; persistencia no equivale a intensidad. Fuente: código 35.}\label{fig:persistencia_avance}
+\end{figure}
+\subsection{Alcances del análisis temporal}
+La estabilidad de la persistencia global del código 31 (medias próximas a 6,7 h y medianas de 6 h) no implica estabilidad en cada nodo. La desagregación revela respuestas distintas que pueden compensarse al agrupar todos los estados.
+
+Se conservan los segmentos observados: los límites de las ventanas y los huecos pueden truncar períodos. No se aplica corrección por censura ni se unen segmentos a través de faltantes. Los conteos describen períodos observados, no necesariamente inicios físicos completos. El menor tamaño de muestra por combinación modelo--escenario--nodo es 14 períodos, por lo que la precisión no debe suponerse uniforme.
+
+Este análisis exploratorio del SOM global mantiene separados frecuencia, persistencia e intensidad. En él no se estimó incertidumbre temporal ni significancia estadística; el remuestreo posterior del código 46 corresponde a otra referencia SOM, entrenada solo con Historical, y no se traslada a estos nodos. Los cambios tampoco se atribuyen por sí solos a mecanismos atmosféricos específicos.

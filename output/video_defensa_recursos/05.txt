@@ -1,0 +1,1 @@
+Trabajé con cinco modelos climáticos en tres ventanas de veinte años: Historical (1985–2004), Mid (2026–2045) y End (2081–2100). De los 876 mil 560 registros trihorarios originales, excluí nueve sin altura significativa y utilicé los 876 mil 551 válidos, conservando las fechas y etiquetas para reconstruir las series continuas.

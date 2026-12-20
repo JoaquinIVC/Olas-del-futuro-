@@ -1,0 +1,1 @@
+La tabla compara los nodos 28 y 91: ambos tienen alturas casi idénticas, cercanas a 2,90 metros, pero difieren en período de pico (período de pico de 13,63 frente a 12,36 segundos). Mientras el nodo 28 sube 0,696 puntos porcentuales, el 91 cae 1,256 puntos, con acuerdo de los cinco modelos en ambos casos. Esto confirma por qué es necesario analizar las variables en conjunto.

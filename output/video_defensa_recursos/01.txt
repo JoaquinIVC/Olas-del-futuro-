@@ -1,0 +1,1 @@
+Buenos días. Soy Joaquín Vilugrón y hoy presento mi proyecto de título, guiado por la profesora Orietta Nicolis. En este trabajo estudié cómo podrían cambiar las condiciones conjuntas de oleaje y viento frente a Valparaíso, utilizando mapas autoorganizados (SOM) para agrupar estados físicos similares y comparar su frecuencia entre un período histórico y dos ventanas futuras.

@@ -1,0 +1,1 @@
+Este mapa muestra la altura significativa (altura significativa) de cada prototipo histórico en la malla diez por diez: los tonos amarillos arriba a la izquierda superan los 3,5 metros y los morados abajo al centro bajan de 2 metros. Destaco los nodos 28 y 91 —ambos cercanos a 2,90 metros—, recordando que cada celda integra también períodos, direcciones y viento.

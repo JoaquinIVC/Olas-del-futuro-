@@ -1,0 +1,12 @@
+{
+  "model": "MRI-CGCM3",
+  "scenario": "Mid RCP8.5",
+  "grid": "5x5",
+  "n_records": 58439,
+  "qe": 1.5633895580087143,
+  "te": 0.040863122230017625,
+  "occupied_nodes": 25,
+  "max_occupation_pct": 5.665736922260819,
+  "elapsed_seconds": 1.9082235000096262,
+  "weights_sha256": "77376154784cac9b080f8d7f8fb7c3e59ee6f32995b4bb91ce8cd40f5d88fa5d"
+}

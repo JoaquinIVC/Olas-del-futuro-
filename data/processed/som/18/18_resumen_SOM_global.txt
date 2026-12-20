@@ -1,0 +1,10 @@
+SOM GLOBAL - MODELOS Y ESCENARIOS
+
+Registros totales base: 876560
+Registros utilizados: 876551
+Modelos: 5
+Escenarios: 3
+Malla: 7 x 7
+Nodos: 49
+Épocas: 1
+Error de cuantización: 1.1651263847545295

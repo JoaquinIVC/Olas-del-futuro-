@@ -1,0 +1,10 @@
+SOM GLOBAL - TODAS LAS VARIABLES
+
+Registros base: 876560
+Registros utilizados: 876551
+Variables físicas: 9
+Variables matemáticas: 12
+Modelos: 5
+Escenarios: 3
+Malla: 7 x 7
+Error de cuantización: 1.7894419313131606

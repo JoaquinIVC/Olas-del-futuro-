@@ -1,0 +1,12 @@
+{
+  "model": "MRI-CGCM3",
+  "scenario": "Historical",
+  "grid": "10x10",
+  "n_records": 58439,
+  "qe": 1.4545822508336268,
+  "te": 0.03800544157155324,
+  "occupied_nodes": 100,
+  "max_occupation_pct": 3.001420284399117,
+  "elapsed_seconds": 2.7005248999921605,
+  "weights_sha256": "b5648543573eab2add004c5430292bd15aad722d0febd0f353e1c9fd76133fe5"
+}

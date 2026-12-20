@@ -1,0 +1,98 @@
+[
+  {
+    "number": 1,
+    "filename": "som_correlacion_variables.png",
+    "english_zip_member": "report_figures_en/som_correlation_variables.png",
+    "english_sha256": "db1d4263b6c22a74dab72ce8b6029fac6e9bdc5744090a2d0fe59e3f2ab0f68a",
+    "spanish_sha256": "8b704109297103c34c788ae9dab560baf154d7d7a26789d67fa85bae8b365324",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 2,
+    "filename": "som_pca_ponderado_varianza.png",
+    "english_zip_member": "report_figures_en/som_weighted_pca_variance.png",
+    "english_sha256": "260c39e3c507d3fd6ca5e2123e02388e70f28f9e2788941856557a4ce8c36eb6",
+    "spanish_sha256": "7f7b84f0227c9bc621ca0b65873c04ef79c4fd30050f46a240a5f47c5a2447b7",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 3,
+    "filename": "som_validacion_mallas.png",
+    "english_zip_member": "report_figures_en/som_grid_validation.png",
+    "english_sha256": "f774f5698a3f54f2268eea2fdfaf323fdd3e7ff724b78ef71f5cfca5d96a2d80",
+    "spanish_sha256": "6199c70405f7868157185239ca462faae5aed767ef936a99afd85e6eb1174f6a",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 4,
+    "filename": "32_mapa_nodos_Hm0.png",
+    "english_zip_member": "report_figures_en/32_mapa_nodos_Hm0_en.png",
+    "english_sha256": "60895b7bfd1e7ab4d558ee6cdc601c57a4df1168ad344f6db878e17293b86bd3",
+    "spanish_sha256": "e3cea11b3ee901b1c240bd46944569011648221caca5e4325db17b698c6a25d4",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 5,
+    "filename": "32_U_Matrix_SOM.png",
+    "english_zip_member": "report_figures_en/32_U_Matrix_SOM_en.png",
+    "english_sha256": "325f127e8106b7646ff7813559f72c94f45ce55fbc7de722ca1d1210db46abd4",
+    "spanish_sha256": "e5739313af0e5b9c7490956b09a35d5246b1ba5b19ac7cce209ccfd9dc1b2537",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 6,
+    "filename": "avance_cambio_Mid.pdf",
+    "english_zip_member": "report_figures_en/mean_change_Mid_minus_Historical.pdf",
+    "english_sha256": "52eb283da738a5d00ace55f5dfcda08d640079789524a54eb737445d082348da",
+    "spanish_sha256": "629e4d9e0289731a9bf15aee7fd16ce4fe77286a6eef5eb4530292602142572a",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 7,
+    "filename": "avance_cambio_End.pdf",
+    "english_zip_member": "report_figures_en/mean_change_End_minus_Historical.pdf",
+    "english_sha256": "be31a5ca449dda7b3337ba1205bd237333b337a4ee0c47fc6fb4255fdac2bfed",
+    "spanish_sha256": "b5e94ac5b002cd8fc9c638d34e2138cd7553d8d00d6f3b07d55d0691b8320261",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 8,
+    "filename": "avance_acuerdo_End.pdf",
+    "english_zip_member": "report_figures_en/sign_agreement_End_minus_Historical.pdf",
+    "english_sha256": "231dfce04dbfdca854d436a9249e278fb967ea7096c113ac1e1f4e2d316c0ec0",
+    "spanish_sha256": "ec842d55894f2ba47d085f9478c9da959cb01f5d8303b57ba747e8f6d1ad1286",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 9,
+    "filename": "avance_persistencia.pdf",
+    "english_zip_member": "report_figures_en/persistence_changes_selected_nodes.pdf",
+    "english_sha256": "f668aa2e7620c582652f3c06bb8a501951514ac5508dae96820caddfb789e23c",
+    "spanish_sha256": "7b83ac878602ac98394190c80c3246bc66b62d5b0d11f2e104d0506db8669838",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 10,
+    "filename": "36_variacion_anual_nodos_5_71_100.png",
+    "english_zip_member": "report_figures_en/annual_frequency_nodes_5_71_100.png",
+    "english_sha256": "e99f6a9861aa085baf699a90381a16fa118933aafd76333ca30f3723c511fee4",
+    "spanish_sha256": "56cad2ea27aa897bd497d9c20c57cec8fee0f0757b8958aa48ce6bb5e9d36154",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 11,
+    "filename": "36_ciclo_mensual_nodos_5_71_100.png",
+    "english_zip_member": "report_figures_en/monthly_frequency_nodes_5_71_100.png",
+    "english_sha256": "eefa889ce2ce625e5cf5d6c58d1e9f73c2d27898ac5502d63d0c26d496156bdd",
+    "spanish_sha256": "d26d0b42a59cb4efafb010e811b8381069e61763db9b6f262cd90da445f722f8",
+    "already_referenced_in_local_overleaf": true
+  },
+  {
+    "number": 12,
+    "filename": "avance_acuerdo_Mid.pdf",
+    "english_zip_member": "report_figures_en/sign_agreement_Mid_minus_Historical.pdf",
+    "english_sha256": "e0f494c5f8b731ed71672aed82a8a4fea6fd74ab74f50ca7c5e60cf41edcf64f",
+    "spanish_sha256": "74c201b8df8b743e2972965c2e548ad53be38539e3b09693fa1832a91ae2ecbc",
+    "already_referenced_in_local_overleaf": false
+  }
+]

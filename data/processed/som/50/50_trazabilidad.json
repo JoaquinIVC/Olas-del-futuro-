@@ -1,0 +1,18 @@
+{
+  "referencia": "41: Historical de cinco modelos, SOM común 10x10",
+  "escenario_futuro": "End RCP8.5",
+  "ponderacion": "media aritmética de cinco cambios End menos Historical por modelo y nodo",
+  "nodos_destacados": [
+    28,
+    91
+  ],
+  "convencion_angular_verificada": false,
+  "unidad_viento_verificada": false,
+  "fuentes_sha256": {
+    "data/processed/som/41/10x10/MULTIMODEL/Historical/41_prototipos.csv": "77dedb26335342c2e71dae229cd884be3191c92b1df62e24d7772402ea8c60ac",
+    "data/processed/som/41/10x10/comparaciones/41_cambios_referencia_multimodelo.csv": "f42d27db21803aa72071db75023c71272eb99ce6c705878ec9fce21e7418ab2b",
+    "data/processed/som/41/10x10/comparaciones/41_ensamble_referencia_multimodelo.csv": "caf8781401fc6d7147183dc7c32c99325fec710d895e50618117dafe82e2d3b3",
+    "data/processed/som/41/10x10/comparaciones/41_acuerdo_referencia_multimodelo.csv": "9fa065931e60984fedaa41bf25cdd35c075c925c04cbe046f9818e9a055a8296",
+    "codigos/50_componentes_y_cambio_som.py": "fb3d6be65e684e914c927269e013cd74ba7a68834d4f644ebc2d662883975da1"
+  }
+}

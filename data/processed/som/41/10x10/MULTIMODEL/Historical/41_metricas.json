@@ -1,0 +1,12 @@
+{
+  "model": "MULTIMODEL",
+  "scenario": "Historical",
+  "grid": "10x10",
+  "n_records": 292195,
+  "qe": 1.4340502201001761,
+  "te": 0.03338523930936532,
+  "occupied_nodes": 100,
+  "max_occupation_pct": 2.6496004380636218,
+  "elapsed_seconds": 10.933312100009061,
+  "weights_sha256": "d7f18d5e8bd2638a66ab9da0cee8d3f226e1a04372ff761481f9bb87238955e5"
+}

@@ -1,0 +1,68 @@
+\clearpage
+\section{Variación anual y mensual de la ocupación de los estados SOM}
+\label{sec:variacion36}
+\subsection{Pregunta, datos y denominadores}
+El código 36 describe la variación anual y mensual de los estados del SOM global exploratorio. Reutiliza la frecuencia anual del código 31 y las 876.551 asignaciones BMU del código 30, sin modificar los prototipos ni su numeración. Cada escenario aporta 20 años por modelo. Se analizaron los 100 nodos; las figuras destacan los nodos 5, 71 y 100 de la interpretación física anterior.
+
+Para el modelo $m$, escenario $s$, año $a$, mes $q$ y nodo $k$, se calcularon
+\[
+f^{(a)}_{m,s,a,k}=100\frac{N_{m,s,a,k}}{N_{m,s,a}}, \qquad
+f^{(q)}_{m,s,a,q,k}=100\frac{N_{m,s,a,q,k}}{N_{m,s,a,q}}.
+\]
+Los denominadores son todos los registros válidos del modelo en ese año o mes, respectivamente. Así, las frecuencias de los 100 nodos suman 100\,\% en cada unidad temporal. Los nueve registros con Hm0 faltante continúan excluidos y no se interpolan. La desviación estándar interanual se calcula con los 20 porcentajes anuales de cada modelo, escenario y nodo; luego se puede resumir entre los cinco modelos sin confundir ambas fuentes de variación.
+
+Para el ciclo mensual, los conteos de un mismo mes calendario se suman a través de los 20 años de cada ventana antes de dividir por el total de registros válidos de ese mes. Cada contraste mensual se forma dentro de un modelo, comparando el mismo mes de Mid o End con Historical, y después se promedian los cinco cambios con igual peso. Su unidad es puntos porcentuales (pp). La media simple de los 20 porcentajes anuales puede diferir levemente de la frecuencia de toda la ventana, debido a la duración distinta de los años bisiestos y a los pocos registros faltantes.
+
+Las tablas del código 36 contienen 1.500 combinaciones modelo--escenario--nodo, 18.000 resúmenes modelo--escenario--mes--nodo y 2.400 cambios mensuales del ensamble. Los conteos anual y mensual reproducen los totales y denominadores del código 33. Esta comprobación permite atribuir las nuevas diferencias a la agregación temporal, no a una reasignación de estados.
+
+\subsection{Variación entre años}
+La Figura~\ref{fig:variacion_anual36} presenta los 20 años de cada ventana por separado. Las líneas tenues corresponden a los cinco modelos y la línea gruesa a su media anual; no se unen los tres períodos como si constituyeran una serie continua. La Tabla~\ref{tab:variacion_anual36} resume la frecuencia de cada ventana y la desviación estándar interanual media de los modelos para tres estados ilustrativos.
+
+\begin{table}[H]
+\centering\small
+\caption{Frecuencia media de los cinco modelos durante cada ventana y media de sus desviaciones estándar entre 20 años. La dispersión se expresa en pp; no es un intervalo de confianza. Fuente: código 36.}
+\label{tab:variacion_anual36}
+\begin{tabular}{@{}rlrr@{}}
+\toprule
+Nodo & Escenario & Frecuencia [\%] & Desviación interanual [pp] \\
+\midrule
+5 & Historical & 1,433 & 0,580 \\
+5 & Mid RCP8.5 & 1,788 & 0,612 \\
+5 & End RCP8.5 & 1,854 & 0,623 \\
+71 & Historical & 1,699 & 0,642 \\
+71 & Mid RCP8.5 & 1,970 & 0,665 \\
+71 & End RCP8.5 & 2,207 & 0,787 \\
+100 & Historical & 1,434 & 0,803 \\
+100 & Mid RCP8.5 & 1,082 & 0,595 \\
+100 & End RCP8.5 & 0,575 & 0,454 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Los nodos 5 y 71 ganan frecuencia media hacia End, mientras el nodo 100 la pierde. Sin embargo, la amplitud de sus trayectorias anuales y las diferencias visibles entre modelos impiden interpretar la diferencia entre ventanas como una tendencia uniforme de todos los años. La desviación interanual describe fluctuación dentro de cada ventana; por sí sola no determina si el contraste entre ventanas es estadísticamente significativo.
+
+\clearpage
+\begin{landscape}
+\begin{figure}[H]
+\centering
+\includegraphics[width=.95\linewidth,height=.76\textheight,keepaspectratio]{36_variacion_anual_nodos_5_71_100.png}
+\caption{Frecuencia anual de los nodos 5, 71 y 100. Cada columna corresponde a una ventana de 20 años; líneas tenues: modelos individuales; línea gruesa: media anual de cinco modelos. Los paneles de una misma fila comparten escala vertical. \textit{Lectura:} Se comparan niveles y variabilidad entre ventanas; las líneas no forman una serie continua entre 2004, 2026 y 2081. Fuente: código 36.}
+\label{fig:variacion_anual36}
+\end{figure}
+\end{landscape}
+
+\clearpage
+\subsection{Ciclo mensual y cambios estacionales}
+La Figura~\ref{fig:ciclo_mensual36} muestra las frecuencias mensuales climatológicas de los mismos tres nodos. La línea representa la media de los cinco modelos y la banda el rango mínimo--máximo entre ellos; la banda no es un intervalo de confianza. Los nodos 5 y 71 muestran mayor ocupación durante parte de la segunda mitad del año, mientras el nodo 100 tiene una concentración histórica marcada en los meses invernales.
+
+En End frente a Historical, la disminución media mensual del nodo 100 es mayor en junio ($-2{,}704$ pp), julio ($-2{,}416$ pp) y agosto ($-2{,}359$ pp). Los cinco modelos muestran disminución en cada uno de esos meses. Para el nodo 71 el mayor aumento medio ocurre en agosto ($+1{,}617$ pp), con cuatro modelos que aumentan y uno que disminuye. Para el nodo 5 corresponde a septiembre ($+1{,}192$ pp), también con acuerdo de cuatro modelos. Estos son máximos descriptivos dentro de los meses examinados, no resultados de una prueba de hipótesis. Las diferencias mensuales en pp no se suman directamente para obtener la diferencia de frecuencia de toda la ventana, pues los meses poseen distintos denominadores.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.74\textheight,keepaspectratio]{36_ciclo_mensual_nodos_5_71_100.png}
+\caption{Ciclo mensual de ocupación de los nodos 5, 71 y 100 en cada escenario. Línea: media de las frecuencias mensuales de los cinco modelos; banda: mínimo--máximo entre modelos. Los porcentajes se calculan dentro de cada mes calendario y escenario. \textit{Lectura:} Cada porcentaje usa los registros válidos de ese mes y escenario como denominador. La banda muestra dispersión descriptiva entre modelos, no un intervalo de confianza. Fuente: código 36.}
+\label{fig:ciclo_mensual36}
+\end{figure}
+
+\subsection{Alcance de la incertidumbre}
+En este análisis exploratorio, la variación anual y el rango entre modelos son descriptivos. Los cinco modelos no equivalen a cinco réplicas independientes, y los años sucesivos tampoco deben tratarse automáticamente como independientes. Probar cada combinación de 100 nodos, dos contrastes y doce meses exigiría atender la dependencia temporal y las comparaciones múltiples. Por ello los resultados por nodo no se describen como significativos. El remuestreo posterior de la Sección~\ref{sec:incertidumbre46} pertenece al diseño con referencias Historical fijas y no se traslada a estos nodos.

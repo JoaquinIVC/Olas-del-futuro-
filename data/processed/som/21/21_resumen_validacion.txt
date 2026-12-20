@@ -1,0 +1,16 @@
+VALIDACIÓN SOM - TODAS LAS VARIABLES
+
+Registros: 876551
+Nodos ocupados: 49
+Nodos vacíos: 0
+Variables físicas: 9
+Dimensiones matemáticas: 12
+
+Máximo Hm0 [m]: Nodo 47, 3.534390
+Máximo Tpeak [s]: Nodo 1, 18.215865
+Máximo Tz [s]: Nodo 49, 10.549316
+Máximo Tm10 [s]: Nodo 49, 13.987115
+Máximo Tm01 [s]: Nodo 49, 12.174322
+Máximo windspeed: Nodo 7, 12.528318
+
+Las variables PWD, MWD y winddir están representadas mediante seno y coseno.

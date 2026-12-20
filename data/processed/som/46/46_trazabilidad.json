@@ -1,0 +1,28 @@
+{
+  "script_sha256": "9cfb07b87657e057f02f9053dac4544bc9bffe914e963a311d69e5925be87223",
+  "input_sha256": {
+    "data\\processed\\som\\44\\5x5\\multimodelo\\44_frecuencia_anual.csv": "b94db8af68daa9ae7e0f58e82ac31b325d4b5bd02ab379c0b8759d5d71eee204",
+    "data\\processed\\som\\44\\7x7\\multimodelo\\44_frecuencia_anual.csv": "58325febc9d795013ba99c70b849a6504b76930c76117eaa6ebcd9630baa8f10",
+    "data\\processed\\som\\44\\10x10\\multimodelo\\44_frecuencia_anual.csv": "ff7aaad91fc10a884a3a5e2084860754c96e66cff818a604e29aeae3051b5463",
+    "data\\processed\\som\\45\\45_redistribucion_modelo.csv": "06e7164371197f7d4d1c209319b9590963f5520e5b57f5228890fcad39a94500"
+  },
+  "seed": 20261026,
+  "replicas": 5000,
+  "block_lengths_years": [
+    1,
+    2,
+    3
+  ],
+  "resampling_unit": "whole calendar years, noncircular moving blocks within each model and scenario",
+  "estimand": "TVD(End, Historical) minus TVD(Mid, Historical), percentage points",
+  "reference": "fixed, grid-specific, multimodel Historical SOM from code 41",
+  "model_treatment": "five fixed models, equally weighted; models are not bootstrapped",
+  "limitations": [
+    "single realization per model and scenario",
+    "fixed PCA/SOM and BMU assignments",
+    "confidence intervals cover temporal resampling only",
+    "stationarity within each 20-year window is assumed",
+    "model dependence and structural uncertainty are not quantified",
+    "not a test of anthropogenic attribution or all-node significance"
+  ]
+}

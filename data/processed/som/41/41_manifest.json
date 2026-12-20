@@ -1,0 +1,20 @@
+{
+  "source_sha256": "512c1c818757948a4e881f28b8105948c66e0a613f8b0ec74671a339325e2c1d",
+  "script_sha256": "a63fbfafa839aa1d3d7517fbe550fd01c0173d734a21d77614ffb4fc9befd176",
+  "training_for_scaler_and_pca": "Historical only, all five models",
+  "valid_records": 876551,
+  "historical_records": 292195,
+  "n_components_95pct_historical": 8,
+  "historical_variance_retained_pct": 96.47364708675727,
+  "random_seed": 42,
+  "grid_sizes": [
+    5,
+    7,
+    10
+  ],
+  "training_epochs": 1,
+  "learning_rate": 0.5,
+  "neighborhood": "gaussian",
+  "sigma": "grid_size / 3",
+  "som_future_scenarios_pooled_in_training": false
+}

@@ -1,0 +1,17 @@
+{
+  "entradas_sha256": {
+    "data\\processed\\som\\31\\31_frecuencia_anual_nodos.csv": "de18596f821561ebbb0b05407c49eb48ac00fc5824d6674c29445f456e503763",
+    "data\\processed\\som\\30\\30_asignacion_SOM_definitivo.csv": "ecf6ecb16c9f2d6daaf7da86bb28fcad601dfdb76286c898e7e1d73d7f2879e6",
+    "data\\processed\\som\\30\\30_prototipos_SOM_definitivo.csv": "ee845251ff49bb0a74cd3c43b752a3874fabaf29a65f45b0164c01cb0f9f5218",
+    "data\\processed\\som\\29\\29_pesos_SOM_10x10.npy": "141716d5c443f4f3f94096445e3a33d119dc7a81dd5908057371cf83f8a4dc1f",
+    "data\\processed\\som\\33\\33_frecuencia_modelo_escenario.csv": "bde0d844549bc2bd11b07c8104b0f959ca0a0027a5fd69938518b3568b475368",
+    "data\\processed\\som\\33\\33_ensemble_cambios.csv": "527484663a30b528f3752f26f4657198810b194ce3f2c5e29128b733c56518d6",
+    "data\\processed\\som\\33\\33_acuerdo_multimodelo.csv": "6b44743a25f3c0c0bb64fe18bd7c359b9dda68f63b5b6cc9cc940220f9028f8b"
+  },
+  "script_sha256": "e5e5c3e7fd24ba97309fbfaaa7787b5f4a95d6f7b266772c5c6992ee23084f13",
+  "registros": 876551,
+  "filas_anuales": 30000,
+  "filas_resumen_mensual": 18000,
+  "faltantes_hm0_excluidos_previamente": 9,
+  "nota": "Variabilidad descriptiva; sin inferencia de significancia."
+}

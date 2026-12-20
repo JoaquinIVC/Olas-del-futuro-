@@ -1,0 +1,44 @@
+{
+  "script_sha256": "986b562e8a3543ae6df5c80100da7b64375a055746906e3feb44f712cd2bfb12",
+  "trained_new_soms": false,
+  "period_definition": "same node at consecutive 3-hour timestamps within model/scenario",
+  "duration_definition": "N_records times 3 hours",
+  "grids": {
+    "5x5": {
+      "assignments_sha256": "6b15f753c5486a1ce69331c61b7ce82b9108f97aa17f4fb9cd0ab0aed98887ba",
+      "periods": 241136,
+      "annual_rows": 7500,
+      "monthly_rows": 4500,
+      "selected_nodes": [
+        8,
+        20,
+        19
+      ],
+      "validation": "internal identities and code 37"
+    },
+    "7x7": {
+      "assignments_sha256": "e4aa28d5bee0cddffca7f3e29d4925f1eb5c7ab97d04148a28e4dcb519ec0230",
+      "periods": 309738,
+      "annual_rows": 14700,
+      "monthly_rows": 8820,
+      "selected_nodes": [
+        19,
+        49,
+        47
+      ],
+      "validation": "internal identities and code 37"
+    },
+    "10x10": {
+      "assignments_sha256": "69fb75f215b71b30a7d462a4d8db2a05d11a76d231a58e16b59c4396b3d2cf7e",
+      "periods": 392497,
+      "annual_rows": 30000,
+      "monthly_rows": 18000,
+      "selected_nodes": [
+        71,
+        100,
+        80
+      ],
+      "validation": "matches codes 31, 35, 36"
+    }
+  }
+}

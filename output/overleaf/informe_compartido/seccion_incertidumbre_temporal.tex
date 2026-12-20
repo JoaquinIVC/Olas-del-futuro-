@@ -1,0 +1,45 @@
+\subsection{Sensibilidad a la variabilidad entre años}
+\label{sec:incertidumbre46}
+
+El acuerdo de signo describe la coincidencia entre modelos en la dirección del cambio de frecuencia por nodo (Figura~\ref{fig:componentes50}). El remuestreo evalúa la diferencia de redistribución global $D$ entre End y Mid respecto de Historical (Sección~\ref{sec:metodo_redistribucion}). Los conteos anuales reproducen los resultados del código 45. El Cuadro~\ref{tab:incertidumbre46} muestra la media de los cinco modelos y los intervalos con bloques de dos años.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia de redistribución End menos Mid frente a Historical por malla. Los intervalos son los percentiles 2,5 y 97,5 del remuestreo con bloques de dos años y describen incertidumbre temporal condicionada a los modelos, al SOM y a sus asignaciones fijas; no incorporan incertidumbre estructural ni de entrenamiento.}
+\label{tab:incertidumbre46}
+\small
+\begin{tabular}{@{}lrrc@{}}
+\toprule
+Malla & Media de cinco modelos (pp) & Intervalo percentil 95\,\% (pp) & Modelos $D>0$\\
+\midrule
+$5\times5$ & 5,703 & [4,163; 6,463] & 5/5\\
+$7\times7$ & 5,511 & [4,000; 6,177] & 5/5\\
+$10\times10$ & 5,706 & [4,159; 6,151] & 5/5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Los quince intervalos individuales por modelo y malla tienen límite inferior positivo con bloques de dos años. El intervalo de la media de cada malla conserva esa propiedad con bloques de uno y tres años y al excluir cualquiera de los cinco modelos. Esto respalda la estabilidad del \emph{orden} End $>$ Mid frente al remuestreo de las anualidades disponibles. Los intervalos describen la variación temporal de un contraste global con el PCA, el SOM y las asignaciones fijos. La disponibilidad de una serie por combinación de modelo y ventana limita la separación de la variabilidad interna y las diferencias entre modelos. La interpretación se acota a las simulaciones analizadas.
+
+\subsection{Sensibilidad a la inicialización del SOM}
+\label{sec:inicializacion51}
+
+Los pesos iniciales de los nueve entrenamientos alternativos eran diferentes de los de la inicialización PCA y entre sí dentro de cada malla, incluso al alinear las cuadrículas. Al finalizar el entrenamiento, los nueve mapas coincidieron bit a bit con la referencia Historical correspondiente tras aplicar una rotación, una reflexión o la orientación original. En consecuencia, el QE, el TE, la ocupación y la redistribución por modelo coincidieron con los de referencia. En las tres mallas, End superó a Mid en los cinco modelos para todos los arranques del Cuadro~\ref{tab:inicializacion51}.
+
+\begin{table}[H]
+\centering
+\caption{Comparación con tres inicializaciones alternativas por malla. Se muestran las métricas Historical y, en puntos porcentuales, la redistribución media de los cinco modelos respecto de Historical. Las cifras son comunes a la inicialización PCA y a los tres arranques alternativos de cada malla. Fuente: código 51.}
+\label{tab:inicializacion51}
+\small
+\begin{tabular}{@{}lrrrrrc@{}}
+\toprule
+Malla & QE & TE & Nodos ocupados & Mid (pp) & End (pp) & Modelos $D>0$\\
+\midrule
+$5\times5$ & 1,5670 & 0,0740 & 25 & 4,938 & 10,641 & 5/5\\
+$7\times7$ & 1,4971 & 0,0489 & 49 & 5,552 & 11,063 & 5/5\\
+$10\times10$ & 1,4341 & 0,0334 & 100 & 6,211 & 11,916 & 5/5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La prueba evalúa el efecto de cambiar los prototipos iniciales con los mismos datos, parámetros y orden de entrenamiento. La sensibilidad al orden, al número de pasadas y a otras configuraciones queda abierta.

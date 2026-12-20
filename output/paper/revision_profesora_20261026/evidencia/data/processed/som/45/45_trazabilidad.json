@@ -1,0 +1,26 @@
+{
+  "script_sha256": "72950e6b54b7a10a18de6b76fd6726848b453c0e5b2e7261eecc0ddebabed73c",
+  "input_sha256": {
+    "data\\processed\\som\\41\\5x5\\comparaciones\\41_cambios_referencia_multimodelo.csv": "c072a1f5fb311d0d8902132900a57fca9bd575f9640b3a169370f4d13332ac85",
+    "data\\processed\\som\\41\\5x5\\comparaciones\\41_frecuencias_referencia_multimodelo.csv": "7f084f5bddfa443e36804d9f0728d38291f012ab0b1f5749bad9fa3487bd7041",
+    "data\\processed\\som\\44\\5x5\\multimodelo\\44_persistencia.csv": "64c1f106295235e19a8b5e5a8f16690e3d6f5d8a906d462debc0f702ea8488c2",
+    "data\\processed\\som\\44\\5x5\\multimodelo\\44_cambios_mensuales.csv": "e1cc53849dbcf0219963938b827406fe1f898f15bc22ad6a354c701c52fba1d3",
+    "data\\processed\\som\\44\\5x5\\multimodelo\\44_frecuencia_anual.csv": "b94db8af68daa9ae7e0f58e82ac31b325d4b5bd02ab379c0b8759d5d71eee204",
+    "data\\processed\\som\\41\\7x7\\comparaciones\\41_cambios_referencia_multimodelo.csv": "19c7dcdf249304609c9c3369b6710ee870345ae4d881c0c7c075030f614073c9",
+    "data\\processed\\som\\41\\7x7\\comparaciones\\41_frecuencias_referencia_multimodelo.csv": "06e65aa77d420dea884d901cc1455da5bace7919f332f62e4a77be2d7b955bac",
+    "data\\processed\\som\\44\\7x7\\multimodelo\\44_persistencia.csv": "daa0f6b7dd22534f9aaa37bcecef63e1bc2f2f4c50a83beb66cfd18817be43e9",
+    "data\\processed\\som\\44\\7x7\\multimodelo\\44_cambios_mensuales.csv": "e8ec9a4a2e639bd18fd25c4fd6530d81e2c9ea86773595fc47e6a94f86f4e0e6",
+    "data\\processed\\som\\44\\7x7\\multimodelo\\44_frecuencia_anual.csv": "58325febc9d795013ba99c70b849a6504b76930c76117eaa6ebcd9630baa8f10",
+    "data\\processed\\som\\41\\10x10\\comparaciones\\41_cambios_referencia_multimodelo.csv": "f42d27db21803aa72071db75023c71272eb99ce6c705878ec9fce21e7418ab2b",
+    "data\\processed\\som\\41\\10x10\\comparaciones\\41_frecuencias_referencia_multimodelo.csv": "b6f518bd8a2f252db4d81763f57628bbdffc716e2af0c8bfe9ba14ffc651a020",
+    "data\\processed\\som\\44\\10x10\\multimodelo\\44_persistencia.csv": "c02bd0c969f153f1b8605f526577ba00f4da08b9545d1302a1309954a07a066f",
+    "data\\processed\\som\\44\\10x10\\multimodelo\\44_cambios_mensuales.csv": "18004dddebce3162650ffb9c6e17ec053172060b462a98065983f273eb894164",
+    "data\\processed\\som\\44\\10x10\\multimodelo\\44_frecuencia_anual.csv": "ff7aaad91fc10a884a3a5e2084860754c96e66cff818a604e29aeae3051b5463"
+  },
+  "trained_new_soms": false,
+  "metric": "half sum of absolute node-frequency differences, in percentage points",
+  "reference": "common Historical SOM within each grid",
+  "node_ids_across_grids_equivalent": false,
+  "annual_distance": "each year's node distribution vs same model's Historical 20-year distribution",
+  "warning": "TVD and global episode duration depend on grid resolution; compare scenario contrasts within each grid"
+}

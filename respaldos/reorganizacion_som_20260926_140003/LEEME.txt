@@ -1,0 +1,1 @@
+Copias anteriores al ajuste de rutas. inventario.csv registra origen, destino y SHA256 de todos los productos SOM.

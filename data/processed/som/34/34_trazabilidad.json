@@ -1,0 +1,17 @@
+{
+  "entradas_sha256": {
+    "data\\processed\\som\\30\\30_prototipos_SOM_definitivo.csv": "ee845251ff49bb0a74cd3c43b752a3874fabaf29a65f45b0164c01cb0f9f5218",
+    "data\\processed\\som\\33\\33_ensemble_cambios.csv": "527484663a30b528f3752f26f4657198810b194ce3f2c5e29128b733c56518d6",
+    "data\\processed\\som\\33\\33_acuerdo_multimodelo.csv": "6b44743a25f3c0c0bb64fe18bd7c359b9dda68f63b5b6cc9cc940220f9028f8b",
+    "data\\processed\\som\\33\\33_frecuencia_modelo_escenario.csv": "bde0d844549bc2bd11b07c8104b0f959ca0a0027a5fd69938518b3568b475368",
+    "data\\processed\\som\\33\\33_cambios_por_modelo.csv": "93d072aa88d9855d9923f9b121106bee1747a3c511481fae093a12ecc33717f5"
+  },
+  "script_sha256": "0e2b0dfa56e010c95b26c643389d8a2557afcf089bf759160aedc292435e442f",
+  "tolerancia_signo_pp": 1e-12,
+  "filas": {
+    "tabla_fisica_cambios": 200,
+    "comparacion_Mid_End": 100,
+    "nodos_seleccionados": 18
+  },
+  "validaciones": "Claves unicas, 100 nodos, 5 modelos, 2 contrastes, ausencia de nulos, frecuencias compatibles y conteos de signo contrastados con codigo 33."
+}

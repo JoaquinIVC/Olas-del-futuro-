@@ -1,0 +1,18 @@
+{
+  "entradas_sha256": {
+    "data\\processed\\som\\31\\31_persistencia_modelo_nodo.csv": "a2656b49b69a5409f142a4b312f67f29b78526e422c48cc10a7350663af5e30c",
+    "data\\processed\\som\\31\\31_periodos_continuos_SOM.csv": "fd982a59330596b9e48d4aff34ee7d4337b3cc21ea9de6b9b36b4b721ea7dde7",
+    "data\\processed\\som\\33\\33_frecuencia_modelo_escenario.csv": "bde0d844549bc2bd11b07c8104b0f959ca0a0027a5fd69938518b3568b475368",
+    "data\\processed\\som\\33\\33_cambios_por_modelo.csv": "93d072aa88d9855d9923f9b121106bee1747a3c511481fae093a12ecc33717f5",
+    "data\\processed\\som\\34\\34_nodos_seleccionados.csv": "d4df9660e4865e9fed7983d4843bed693451cf651b973f973175f029ee978d8f"
+  },
+  "script_sha256": "73565855c4757d40c7dab47ce2b10c1a1655472c1cbce779ce74f057ab5c24f2",
+  "filas": {
+    "modelo_escenario": 1500,
+    "cambios_por_modelo": 1000,
+    "ensamble_acuerdo": 800,
+    "seleccion": 144,
+    "cobertura": 15
+  },
+  "validaciones": "Totales, claves, duraciones, agregados 31, identidad de frecuencia y cambios 33 verificados; entradas sin modificaciones."
+}

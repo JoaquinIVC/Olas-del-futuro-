@@ -1,0 +1,15 @@
+CONTRIBUCIÓN DE VARIABLES A LA DISTANCIA SOM
+
+ Variable  Contribucion_media  Porcentaje_distancia
+  winddir            0.792076             20.521547
+      PWD            0.680827             17.639244
+      MWD            0.576266             14.930221
+      Hm0            0.487257             12.624128
+    Tpeak            0.470540             12.191014
+windspeed            0.323123              8.371649
+     Tm10            0.202457              5.245355
+       Tz            0.175667              4.551288
+     Tm01            0.151516              3.925553
+
+Contribución promedio escalar: 7.8182%
+Contribución promedio direccional: 17.6970%

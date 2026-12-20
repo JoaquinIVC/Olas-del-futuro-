@@ -1,0 +1,12 @@
+{
+  "model": "CMCC-CM",
+  "scenario": "Mid RCP8.5",
+  "grid": "7x7",
+  "n_records": 58439,
+  "qe": 1.382267304410985,
+  "te": 0.05563065760878865,
+  "occupied_nodes": 49,
+  "max_occupation_pct": 3.4240832320881602,
+  "elapsed_seconds": 2.073307200014824,
+  "weights_sha256": "9653e366f9167847c7342a25aa050bba5a5dad43da37f7180965164a72c9a3f3"
+}

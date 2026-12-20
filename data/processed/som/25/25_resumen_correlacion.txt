@@ -1,0 +1,37 @@
+ANÁLISIS DE CORRELACIÓN
+
+MATRIZ DE CORRELACIÓN
+
+           Hm0 [m]  Tpeak [s]  Tz [s]  Tm10 [s]  Tm01 [s]  windspeed
+Hm0 [m]     1.0000     0.1668  0.3056    0.2622    0.2916     0.4117
+Tpeak [s]   0.1668     1.0000  0.3327    0.5717    0.4141    -0.0770
+Tz [s]      0.3056     0.3327  1.0000    0.8614    0.9757    -0.5573
+Tm10 [s]    0.2622     0.5717  0.8614    1.0000    0.9442    -0.4295
+Tm01 [s]    0.2916     0.4141  0.9757    0.9442    1.0000    -0.5251
+windspeed   0.4117    -0.0770 -0.5573   -0.4295   -0.5251     1.0000
+
+PARES MÁS CORRELACIONADOS
+
+Variable_1 Variable_2  Correlacion
+    Tz [s]   Tm01 [s]     0.975676
+  Tm10 [s]   Tm01 [s]     0.944209
+    Tz [s]   Tm10 [s]     0.861424
+ Tpeak [s]   Tm10 [s]     0.571705
+    Tz [s]  windspeed    -0.557312
+  Tm01 [s]  windspeed    -0.525060
+  Tm10 [s]  windspeed    -0.429520
+ Tpeak [s]   Tm01 [s]     0.414056
+   Hm0 [m]  windspeed     0.411749
+ Tpeak [s]     Tz [s]     0.332735
+   Hm0 [m]     Tz [s]     0.305608
+   Hm0 [m]   Tm01 [s]     0.291581
+   Hm0 [m]   Tm10 [s]     0.262167
+   Hm0 [m]  Tpeak [s]     0.166784
+ Tpeak [s]  windspeed    -0.076969
+
+CORRELACIONES |r| >= 0.80
+
+Variable_1 Variable_2  Correlacion
+    Tz [s]   Tm01 [s]     0.975676
+  Tm10 [s]   Tm01 [s]     0.944209
+    Tz [s]   Tm10 [s]     0.861424

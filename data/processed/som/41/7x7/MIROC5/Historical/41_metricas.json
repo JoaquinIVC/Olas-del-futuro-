@@ -1,0 +1,12 @@
+{
+  "model": "MIROC5",
+  "scenario": "Historical",
+  "grid": "7x7",
+  "n_records": 58439,
+  "qe": 1.5579507848991319,
+  "te": 0.05852256198771368,
+  "occupied_nodes": 49,
+  "max_occupation_pct": 3.6858946936121426,
+  "elapsed_seconds": 2.06506999998237,
+  "weights_sha256": "c31ff0042b183d1a7da0f51c7792963aedac4d2988982e20ecdba9d75e882aae"
+}

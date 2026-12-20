@@ -1,0 +1,16 @@
+VALIDACIÓN DEL PESO DIRECCIONAL CORREGIDO
+
+ Variable  Contribucion_media  Porcentaje_distancia
+  winddir            0.537811             19.302457
+      PWD            0.492872             17.689560
+    Tpeak            0.397424             14.263850
+      Hm0            0.363571             13.048848
+      MWD            0.347657             12.477666
+windspeed            0.254015              9.116774
+     Tm10            0.165958              5.956342
+       Tz            0.122914              4.411476
+     Tm01            0.104011              3.733027
+
+Promedio variable escalar: 8.4217%
+Promedio variable direccional: 16.4899%
+Relación direccional/escalar: 1.9580

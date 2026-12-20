@@ -1,0 +1,32 @@
+\subsection{Sensibilidad del cambio a la resolución de la malla}
+\label{sec:sintesis_mallas45}
+
+La medida de redistribución definida en la Sección~\ref{sec:metodo_redistribucion} permite comparar Mid y End con Historical dentro de cada modelo y malla. La Tabla~\ref{tab:sintesis_mallas45} resume los resultados de las tres referencias históricas comunes. La magnitud depende de la resolución y no identifica estados equivalentes entre mallas.
+
+\begin{table}[H]
+\centering
+\caption{Redistribución de frecuencias respecto de Historical en la referencia común de cada malla. Mid y End son medias de cinco contrastes calculados por modelo, en puntos porcentuales. La última columna cuenta modelos con mayor redistribución en End que en Mid dentro de la misma malla.}
+\label{tab:sintesis_mallas45}
+\begin{tabular}{@{}lrrc@{}}
+\toprule
+Malla & Mid (pp) & End (pp) & End $>$ Mid\\
+\midrule
+$5\times5$ & 4,938 & 10,641 & 5/5\\
+$7\times7$ & 5,552 & 11,063 & 5/5\\
+$10\times10$ & 6,211 & 11,916 & 5/5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+En las quince comparaciones por modelo y malla, End presenta mayor redistribución respecto de Historical que Mid. La Figura~\ref{fig:sintesis_mallas45} muestra que la magnitud varía entre modelos.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{45_redistribucion_entre_mallas.png}
+\caption{Redistribución de la frecuencia de estados para Mid y End respecto de Historical. Cada punto representa un modelo y cada rombo la media de los cinco. Se compara el orden de escenarios dentro de cada malla; el aumento de la magnitud al refinar la malla no se interpreta como una señal física adicional.}
+\label{fig:sintesis_mallas45}
+\end{figure}
+
+La síntesis mensual, calculada con los veinte años de cada ventana, tiene su mayor redistribución media de End en agosto para las tres mallas: 19,212 pp en $5\times5$, 20,567 pp en $7\times7$ y 23,010 pp en $10\times10$. En 55, 58 y 59 de las 60 combinaciones modelo--mes, respectivamente, End supera a Mid. A escala anual, la distancia media de la distribución de cada año a la distribución Historical de veinte años del mismo modelo también es mayor en End que en Mid para los cinco modelos de cada malla. Historical interviene en la construcción de esa referencia y las distancias anuales son descriptivas, no pruebas de significancia.
+
+La duración media global de los períodos, agregada sobre todos los nodos antes de comparar escenarios, cambia poco entre Historical y End: $-0,184$ h, $-0,076$ h y $-0,079$ h como media de cinco diferencias por modelo en $5\times5$, $7\times7$ y $10\times10$. Los modelos con aumento de duración son 0/5, 2/5 y 1/5, respectivamente. Los ejemplos de la Sección~\ref{sec:temporal_historico} muestran que algunos nodos siguen mecanismos distintos; estos promedios globales no implican que todos los estados acorten su persistencia.

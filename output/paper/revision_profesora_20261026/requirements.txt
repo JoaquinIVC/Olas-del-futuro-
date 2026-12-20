@@ -1,0 +1,7 @@
+# Versiones observadas en el entorno usado para generar los resultados.
+numpy==2.4.6
+pandas==3.0.3
+matplotlib==3.10.9
+scikit-learn==1.9.0
+MiniSom==2.3.6
+scipy==1.17.1

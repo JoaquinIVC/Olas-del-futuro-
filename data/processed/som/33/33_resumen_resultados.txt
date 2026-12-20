@@ -1,0 +1,75 @@
+CODIGO 33 - CAMBIO CLIMATICO DEL SOM GLOBAL
+
+Entrada: data\processed\som\30_asignacion_SOM_definitivo.csv
+SHA256 entrada: ecf6ecb16c9f2d6daaf7da86bb28fcad601dfdb76286c898e7e1d73d7f2879e6
+SHA256 script: 0e7e97a43068444e9ee028c568fed0e4ab45090bb68ade2043abf3309b37eaf4
+Registros validos: 876551; cinco modelos; tres escenarios; nodos 1-100.
+No se recalcula PCA, SOM, BMU ni prototipos. No se interpolan faltantes.
+Frecuencia = 100 * N_nodo / N_validos del modelo/escenario.
+Cambio = futuro - Historical, en puntos porcentuales (pp).
+Ensamble = media aritmetica de los cinco cambios; no frecuencia pooled.
+Dispersion = desviacion estandar muestral (ddof=1), minimo y maximo entre modelos; no intervalo de confianza.
+Acuerdo: conteo de signos con tolerancia numerica 1e-12 pp; no umbral fisico ni prueba de significancia.
+Los modelos no se presuponen estadisticamente independientes.
+Frecuencias suman 100%; cambios suman 0 pp; conteos de acuerdo suman 5.
+Contrastes con frecuencias 31, cambios 30 y ensamble 31: OK (atol=1e-10 pp).
+Mapas: origen superior, fila/columna 0-9; nodo = fila*10 + columna + 1.
+Escalas comunes entre los 15 mapas de frecuencia y entre los 10 mapas de cambios por modelo.
+Los dos mapas del ensamble comparten una escala propia; consultar sus barras.
+
+REGISTROS POR MODELO/ESCENARIO
+modelo     escenario 
+Access1.0  End RCP8.5    58432
+           Historical    58439
+           Mid RCP8.5    58440
+CMCC-CM    End RCP8.5    58432
+           Historical    58439
+           Mid RCP8.5    58439
+EC-EARTH   End RCP8.5    58432
+           Historical    58439
+           Mid RCP8.5    58439
+MIROC5     End RCP8.5    58432
+           Historical    58439
+           Mid RCP8.5    58439
+MRI-CGCM3  End RCP8.5    58432
+           Historical    58439
+           Mid RCP8.5    58439
+
+Mid RCP8.5
+Nodos con acuerdo 5/5 en el signo del ensamble: 20
+Nodos con acuerdo al menos 4/5: 58
+Mayores aumentos:
+ SOM_nodo  Delta_media_pp  Desviacion_modelos_pp  Delta_min_pp  Delta_max_pp  N_aumento  N_disminucion  N_sin_cambio
+        5        0.355577               0.087785      0.213898      0.443197          5              0             0
+        1        0.310057               0.407591     -0.109516      0.918907          3              2             0
+       71        0.271046               0.259993     -0.085559      0.562980          4              1             0
+        6        0.258726               0.115438      0.143740      0.414079          5              0             0
+       61        0.212181               0.172767     -0.063314      0.396995          4              1             0
+Mayores disminuciones:
+ SOM_nodo  Delta_media_pp  Desviacion_modelos_pp  Delta_min_pp  Delta_max_pp  N_aumento  N_disminucion  N_sin_cambio
+      100       -0.351480               0.222184     -0.703297     -0.107805          0              5             0
+       99       -0.340529               0.120167     -0.480843     -0.148873          0              5             0
+       98       -0.321364               0.086165     -0.431235     -0.246411          0              5             0
+       94       -0.210138               0.130062     -0.385017     -0.082137          0              5             0
+       80       -0.186180               0.085620     -0.330259     -0.114649          0              5             0
+
+End RCP8.5
+Nodos con acuerdo 5/5 en el signo del ensamble: 36
+Nodos con acuerdo al menos 4/5: 69
+Mayores aumentos:
+ SOM_nodo  Delta_media_pp  Desviacion_modelos_pp  Delta_min_pp  Delta_max_pp  N_aumento  N_disminucion  N_sin_cambio
+       71        0.507802               0.664313     -0.355827      1.463532          4              1             0
+       61        0.425320               0.458803     -0.273646      0.994563          4              1             0
+        5        0.421516               0.358326      0.042935      0.857571          5              0             0
+        4        0.398168               0.238083      0.109653      0.700032          5              0             0
+        3        0.395418               0.140946      0.210580      0.554626          5              0             0
+Mayores disminuciones:
+ SOM_nodo  Delta_media_pp  Desviacion_modelos_pp  Delta_min_pp  Delta_max_pp  N_aumento  N_disminucion  N_sin_cambio
+      100       -0.858947               0.412628     -1.363698     -0.414056          0              5             0
+       80       -0.710064               0.123885     -0.867448     -0.557809          0              5             0
+       99       -0.664206               0.222558     -0.920584     -0.330213          0              5             0
+       70       -0.640574               0.194415     -0.941085     -0.405399          0              5             0
+       98       -0.524885               0.213653     -0.872643     -0.294185          0              5             0
+
+Interpretacion: redistribucion de frecuencia entre estados multivariados fijos.
+Frecuencia no equivale a intensidad ni persistencia. No se asignan etiquetas de tormenta/swell/marejada.

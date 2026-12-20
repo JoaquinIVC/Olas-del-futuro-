@@ -1,0 +1,96 @@
+{
+  "script_sha256": "581d27d1c6ec7a15fa2db7e4b21afe52c6e32c86d6d9a9f939f47ee3181526c9",
+  "trained_new_soms": false,
+  "period_definition": "same node at consecutive 3-hour timestamps per model/scenario",
+  "duration_definition": "N_records * 3 hours",
+  "reference_models_are_not_node_aligned": true,
+  "grids": {
+    "5x5/por_modelo": {
+      "asignaciones_sha256": "28394f661a23804d6ad0a76c694bbf94502d69fb5dc7eb5b304e27c4eb1a6a87",
+      "frecuencias_sha256": "8762e7bde6aebb3ee04d08d1a325ff2da0ea49195b5ae2051d326ed239f5e81d",
+      "periodos": 236460,
+      "filas_anuales": 7500,
+      "filas_mensuales": 4500,
+      "periodos_por_escenario": {
+        "End RCP8.5": 79155,
+        "Historical": 78173,
+        "Mid RCP8.5": 79132
+      }
+    },
+    "5x5/multimodelo": {
+      "asignaciones_sha256": "02f63043012402e515206f2caf7bc0114c2a458801c65439f27a2fb12eea1dbb",
+      "frecuencias_sha256": "7f084f5bddfa443e36804d9f0728d38291f012ab0b1f5749bad9fa3487bd7041",
+      "periodos": 240843,
+      "filas_anuales": 7500,
+      "filas_mensuales": 4500,
+      "periodos_por_escenario": {
+        "End RCP8.5": 80971,
+        "Historical": 79619,
+        "Mid RCP8.5": 80253
+      },
+      "nodos_figuras": [
+        7,
+        25,
+        20
+      ]
+    },
+    "7x7/por_modelo": {
+      "asignaciones_sha256": "7e125f447d797889f4bf0d72bd0567eeb81b1dc3b60642d346c7961e1188a1c0",
+      "frecuencias_sha256": "8ef464861e84a1689b661929ac00dd69c72b132732b8b89c43e73bfbe38097ea",
+      "periodos": 308681,
+      "filas_anuales": 14700,
+      "filas_mensuales": 8820,
+      "periodos_por_escenario": {
+        "End RCP8.5": 103697,
+        "Historical": 102160,
+        "Mid RCP8.5": 102824
+      }
+    },
+    "7x7/multimodelo": {
+      "asignaciones_sha256": "6e48e658a04129dae44ac86f16b48e69fae24ba827be1c3d798720a019539104",
+      "frecuencias_sha256": "06e65aa77d420dea884d901cc1455da5bace7919f332f62e4a77be2d7b955bac",
+      "periodos": 306574,
+      "filas_anuales": 14700,
+      "filas_mensuales": 8820,
+      "periodos_por_escenario": {
+        "End RCP8.5": 102805,
+        "Historical": 101939,
+        "Mid RCP8.5": 101830
+      },
+      "nodos_figuras": [
+        17,
+        49,
+        35
+      ]
+    },
+    "10x10/por_modelo": {
+      "asignaciones_sha256": "6bdc545acbd7805bc37d9ce4c0ea88089c661d78f03be4d5ee715cfa4a707df4",
+      "frecuencias_sha256": "276205e71a22592989d4f46d6afb7f1ec3b8136c8c4a28d89d6810afcc16ec96",
+      "periodos": 384815,
+      "filas_anuales": 30000,
+      "filas_mensuales": 18000,
+      "periodos_por_escenario": {
+        "End RCP8.5": 128982,
+        "Historical": 127568,
+        "Mid RCP8.5": 128265
+      }
+    },
+    "10x10/multimodelo": {
+      "asignaciones_sha256": "aa4349175967a2b475b89331d96b314635f3db422c3b9c821c74eb4abac033d5",
+      "frecuencias_sha256": "b6f518bd8a2f252db4d81763f57628bbdffc716e2af0c8bfe9ba14ffc651a020",
+      "periodos": 390792,
+      "filas_anuales": 30000,
+      "filas_mensuales": 18000,
+      "periodos_por_escenario": {
+        "End RCP8.5": 131129,
+        "Historical": 129676,
+        "Mid RCP8.5": 129987
+      },
+      "nodos_figuras": [
+        28,
+        91,
+        71
+      ]
+    }
+  }
+}

@@ -1,0 +1,261 @@
+\subsection{Comparación de Historical, Mid y End por modelo}
+\label{sec:comparacion_defensa}
+
+Cada modelo se presenta en el orden Historical (1985--2004), Mid (2026--2045) y End (2081--2100). Los mapas de Hm0 y U-Matrix describen los prototipos aprendidos por separado en cada ventana. En ellos, cada número identifica una posición del entrenamiento correspondiente. Para comparar la frecuencia de un mismo estado se usa la secuencia de mapas de ocupación y de cambios, calculada sobre el \textbf{SOM Historical fijo de cada modelo}. Dentro de esa secuencia, una casilla mantiene el mismo perfil en las tres ventanas. Las escalas de color son comunes entre modelos para cada tipo de figura.
+
+\subsubsection{Altura y período de pico en las series originales}
+
+El Cuadro~\ref{tab:hm0_defensa} resume el Hm0 de los registros válidos antes de asignarlos a nodos. La mediana describe el centro de la distribución y el percentil 95 (P95) resume sus valores altos. Se computan por modelo y ventana a partir de las series simuladas cada tres horas.
+
+\begin{table}[H]
+\centering\small
+\caption[Altura significativa de las series simuladas]{Altura significativa Hm0 de las series simuladas originales por modelo y ventana, en metros. H corresponde a Historical, M a Mid y E a End.}
+\label{tab:hm0_defensa}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Modelo & \multicolumn{3}{c}{Mediana (H, M, E)} & \multicolumn{3}{c}{P95 (H, M, E)} \\
+\midrule
+Access1.0 & 2,53 & 2,53 & 2,48 & 3,92 & 3,92 & 3,69 \\
+CMCC-CM & 2,53 & 2,57 & 2,56 & 3,92 & 3,97 & 3,87 \\
+EC-EARTH & 2,53 & 2,54 & 2,53 & 3,92 & 3,93 & 3,90 \\
+MIROC5 & 2,53 & 2,53 & 2,47 & 3,92 & 3,95 & 3,66 \\
+MRI-CGCM3 & 2,53 & 2,53 & 2,48 & 3,92 & 3,91 & 3,71 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Entre Historical y End, la mediana de Hm0 baja en Access1.0, MIROC5 y MRI-CGCM3, sube en CMCC-CM y varía menos de 0,01 m en EC-EARTH. El P95 disminuye en los cinco modelos, con caídas de 0,02 a 0,26 m. La mediana de Tpeak, por su parte, aumenta en los cinco modelos.
+
+\clearpage
+\subsubsection{Access1.0}
+En las series de Access1.0, la mediana de Tpeak fue 13,67 s en Historical, 13,73 s en Mid y 13,87 s en End. El Cuadro~\ref{tab:hm0_defensa} muestra las diferencias de Hm0 en las mismas ventanas.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_hm0_Access1_0.png}
+\caption{Altura significativa Hm0 del SOM 10\(\times\)10 de Access1.0 en Historical, Mid RCP8.5 y End RCP8.5. La escala en metros es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\label{fig:som41_hm0}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{53_frecuencia_Access1_0.png}
+\caption[Ocupación por ventana en Access1.0]{Frecuencia de asignación de los registros de Access1.0 a los nodos de su SOM Historical fijo. En cada ventana, el porcentaje de un nodo se calcula sobre todos los registros válidos de esa ventana.}
+\label{fig:ocupacion_defensa_Access1_0}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_cambio_frecuencia_Access1_0.png}
+\caption{Cambio de frecuencia en Access1.0: Mid y End RCP8.5 respecto de Historical, sobre el SOM histórico fijo de ese modelo. El color expresa puntos porcentuales de frecuencia por nodo.}
+\label{fig:som41_cambio_modelo}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_u_matrix_Access1_0.png}
+\caption{U-Matrix del SOM 10\(\times\)10 de Access1.0 en Historical, Mid RCP8.5 y End RCP8.5. La escala de distancias es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\label{fig:som41_umatrices}
+\end{figure}
+
+Por ejemplo, el nodo 1 del mapa fijo de Access1.0 recibió 3,02\,\% de los registros de Historical, 3,29\,\% de Mid y 3,28\,\% de End. El contraste End frente a Historical fue de +0,26 puntos porcentuales para ese nodo.
+
+\clearpage
+\subsubsection{CMCC-CM}
+En las series de CMCC-CM, la mediana de Tpeak fue 13,67 s en Historical, 13,77 s en Mid y 14,01 s en End. El Cuadro~\ref{tab:hm0_defensa} muestra las diferencias de Hm0 en las mismas ventanas.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_hm0_CMCC-CM.png}
+\caption{Altura significativa Hm0 del SOM 10\(\times\)10 de CMCC-CM en Historical, Mid RCP8.5 y End RCP8.5. La escala en metros es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{53_frecuencia_CMCC-CM.png}
+\caption[Ocupación por ventana en CMCC-CM]{Frecuencia de asignación de los registros de CMCC-CM a los nodos de su SOM Historical fijo. En cada ventana, el porcentaje de un nodo se calcula sobre todos los registros válidos de esa ventana.}
+\label{fig:ocupacion_defensa_CMCC-CM}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_cambio_frecuencia_CMCC-CM.png}
+\caption{Cambio de frecuencia en CMCC-CM: Mid y End RCP8.5 respecto de Historical, sobre el SOM histórico fijo de ese modelo. El color expresa puntos porcentuales de frecuencia por nodo.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_u_matrix_CMCC-CM.png}
+\caption{U-Matrix del SOM 10\(\times\)10 de CMCC-CM en Historical, Mid RCP8.5 y End RCP8.5. La escala de distancias es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\end{figure}
+
+\clearpage
+\subsubsection{EC-EARTH}
+En las series de EC-EARTH, la mediana de Tpeak fue 13,67 s en Historical, 13,77 s en Mid y 13,97 s en End. El Cuadro~\ref{tab:hm0_defensa} muestra las diferencias de Hm0 en las mismas ventanas.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_hm0_EC-EARTH.png}
+\caption{Altura significativa Hm0 del SOM 10\(\times\)10 de EC-EARTH en Historical, Mid RCP8.5 y End RCP8.5. La escala en metros es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{53_frecuencia_EC-EARTH.png}
+\caption[Ocupación por ventana en EC-EARTH]{Frecuencia de asignación de los registros de EC-EARTH a los nodos de su SOM Historical fijo. En cada ventana, el porcentaje de un nodo se calcula sobre todos los registros válidos de esa ventana.}
+\label{fig:ocupacion_defensa_EC-EARTH}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_cambio_frecuencia_EC-EARTH.png}
+\caption{Cambio de frecuencia en EC-EARTH: Mid y End RCP8.5 respecto de Historical, sobre el SOM histórico fijo de ese modelo. El color expresa puntos porcentuales de frecuencia por nodo.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_u_matrix_EC-EARTH.png}
+\caption{U-Matrix del SOM 10\(\times\)10 de EC-EARTH en Historical, Mid RCP8.5 y End RCP8.5. La escala de distancias es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\end{figure}
+
+\clearpage
+\subsubsection{MIROC5}
+En las series de MIROC5, la mediana de Tpeak fue 13,67 s en Historical, 13,82 s en Mid y 14,12 s en End. El Cuadro~\ref{tab:hm0_defensa} muestra las diferencias de Hm0 en las mismas ventanas.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_hm0_MIROC5.png}
+\caption{Altura significativa Hm0 del SOM 10\(\times\)10 de MIROC5 en Historical, Mid RCP8.5 y End RCP8.5. La escala en metros es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{53_frecuencia_MIROC5.png}
+\caption[Ocupación por ventana en MIROC5]{Frecuencia de asignación de los registros de MIROC5 a los nodos de su SOM Historical fijo. En cada ventana, el porcentaje de un nodo se calcula sobre todos los registros válidos de esa ventana.}
+\label{fig:ocupacion_defensa_MIROC5}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_cambio_frecuencia_MIROC5.png}
+\caption{Cambio de frecuencia en MIROC5: Mid y End RCP8.5 respecto de Historical, sobre el SOM histórico fijo de ese modelo. El color expresa puntos porcentuales de frecuencia por nodo.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_u_matrix_MIROC5.png}
+\caption{U-Matrix del SOM 10\(\times\)10 de MIROC5 en Historical, Mid RCP8.5 y End RCP8.5. La escala de distancias es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\end{figure}
+
+\clearpage
+\subsubsection{MRI-CGCM3}
+En las series de MRI-CGCM3, la mediana de Tpeak fue 13,67 s en Historical, 14,00 s en Mid y 14,03 s en End. El Cuadro~\ref{tab:hm0_defensa} muestra las diferencias de Hm0 en las mismas ventanas.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_hm0_MRI-CGCM3.png}
+\caption{Altura significativa Hm0 del SOM 10\(\times\)10 de MRI-CGCM3 en Historical, Mid RCP8.5 y End RCP8.5. La escala en metros es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\label{fig:som41_hm0_mri}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{53_frecuencia_MRI-CGCM3.png}
+\caption[Ocupación por ventana en MRI-CGCM3]{Frecuencia de asignación de los registros de MRI-CGCM3 a los nodos de su SOM Historical fijo. En cada ventana, el porcentaje de un nodo se calcula sobre todos los registros válidos de esa ventana.}
+\label{fig:ocupacion_defensa_MRI-CGCM3}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_cambio_frecuencia_MRI-CGCM3.png}
+\caption{Cambio de frecuencia en MRI-CGCM3: Mid y End RCP8.5 respecto de Historical, sobre el SOM histórico fijo de ese modelo. El color expresa puntos porcentuales de frecuencia por nodo.}
+\label{fig:som41_cambio_mri}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{48_u_matrix_MRI-CGCM3.png}
+\caption{U-Matrix del SOM 10\(\times\)10 de MRI-CGCM3 en Historical, Mid RCP8.5 y End RCP8.5. La escala de distancias es común a los quince SOM independientes. La posición de una celda no se equipara entre escenarios.}
+\end{figure}
+
+\clearpage
+\subsection{Redistribución por modelo sobre la referencia Historical común}
+\label{sec:redistribucion_por_modelo_defensa}
+
+El Cuadro~\ref{tab:redistribucion_defensa} retoma los cinco modelos por separado, esta vez sobre el \textbf{mismo SOM Historical común $10\times10$}. Las frecuencias Historical de cada modelo sirven de base para sus dos contrastes. Los mapas de ocupación muestran una distribución de cien porcentajes. El indicador $R$ de la Sección~\ref{sec:metodo_redistribucion} resume cuánto cambia esa distribución completa frente a Historical. Se suman las magnitudes de las pérdidas y las ganancias y se divide por dos porque toda ganancia de frecuencia se compensa con una pérdida en otros estados.
+
+\begin{table}[H]
+\centering\small
+\caption[Redistribución de frecuencias por modelo]{Redistribución de la frecuencia de estados por modelo en el SOM Historical común de $10	imes10$, en puntos porcentuales. Cada contraste se mide respecto de Historical del mismo modelo. La última columna resta los dos contrastes.}
+\label{tab:redistribucion_defensa}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Modelo & Mid frente a H & End frente a H & End menos Mid \\
+\midrule
+Access1.0 & 6,42 & 13,35 & +6,93 \\
+CMCC-CM & 5,32 & 13,20 & +7,88 \\
+EC-EARTH & 5,72 & 10,41 & +4,70 \\
+MIROC5 & 7,09 & 12,92 & +5,84 \\
+MRI-CGCM3 & 6,50 & 9,69 & +3,19 \\
+\textbf{Media de cinco modelos} & 6,21 & 11,92 & +5,71 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+En End, Access1.0 presenta la mayor redistribución y MRI-CGCM3 la menor. En Mid, MIROC5 presenta la mayor y CMCC-CM la menor. El contraste de End supera al de Mid en los cinco modelos. La media de ambos contrastes es de 6,21 y 11,92 puntos porcentuales, respectivamente. La Figura~\ref{fig:sintesis_mallas45} permite comprobar el mismo orden en las otras dos resoluciones.
+
+Los prototipos de los mapas independientes se emparejaron de forma auxiliar mediante la menor distancia total en el espacio PCA histórico, sin igualar sus números de nodo. La distancia emparejada media entre Historical y Mid fue 0,845, y entre Historical y End fue 0,915, al promediar los cinco modelos en 10\(\times\)10. En cuatro modelos fue mayor para End; MIROC5 mostró el orden inverso. Esta distancia es descriptiva y depende del criterio de emparejamiento.
+
+\subsection{Cambio medio y acuerdo de los cinco modelos}
+
+La referencia Historical común permite comparar el mismo prototipo entre los cinco modelos (Figura~\ref{fig:som41_ensamble}). En End, el nodo histórico 28 aumentó de 1,678\,\% a 2,374\,\% de frecuencia media (+0,696 puntos porcentuales), con aumento en los cinco modelos. El nodo histórico 91 disminuyó de 2,274\,\% a 1,019\,\% ($-1,256$ puntos porcentuales), también con acuerdo unánime. Estos identificadores pertenecen solo a la referencia común de este experimento.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{43_ensamble_y_acuerdo_referencia_historica_10x10.png}
+\caption{Cambio medio de frecuencia en puntos porcentuales (arriba) y número de modelos con aumento (abajo) en Mid y End respecto de Historical. Los cuatro paneles usan el mismo SOM entrenado con Historical de los cinco modelos. Un conteo de cero indica que ningún modelo proyecta un aumento.}
+\label{fig:som41_ensamble}
+\end{figure}
+
+Los estados históricos comunes con mayor aumento medio en End (nodos 28, 38 y 5) presentan Hm0 prototipal de 2,56--3,16\,m y Tpeak de 12,95--15,55\,s. Sus ángulos PWD y MWD se concentran aproximadamente entre 215 y 222 grados. Los tres estados con mayor descenso (nodos 91, 71 y 61) presentan Hm0 de 2,90--3,08\,m y Tpeak de 12,36--14,14\,s, con PWD de 229--244 grados y MWD de 241--269 grados.
+
+\clearpage
+\subsubsection{Interpretación física de los estados que cambian}
+\label{sec:componentes50}
+
+Los nodos 28 y 91 tienen alturas significativas similares y sus frecuencias cambian en sentidos opuestos en End. La Figura~\ref{fig:componentes50} permite seguir ambos nodos en la misma malla, desde las propiedades de los prototipos históricos (paneles a--e) hasta el cambio de frecuencia respecto de Historical (panel f).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{50_componentes_y_cambio_End_par1.pdf}\par
+\smallskip
+\includegraphics[width=\linewidth]{50_componentes_y_cambio_End_par2.pdf}
+\caption{Cinco componentes físicos y cambio medio de frecuencia End menos Historical sobre la misma referencia Historical común $10\times10$. Las posiciones e identificadores se mantienen en los seis paneles. Los ángulos tienen escalas cíclicas y el cambio de frecuencia se muestra en puntos porcentuales, con igual peso para los cinco modelos. Fuente: códigos 41 y 50.}
+\label{fig:componentes50}
+\end{figure}
+
+\clearpage
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{50_componentes_y_cambio_End_par3.pdf}\par
+\smallskip
+Figura~\ref{fig:componentes50} (continuación).\par
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Prototipos de los nodos destacados y cambio de su frecuencia en End. La velocidad del viento conserva la escala original y la convención desde/hacia de los ángulos está por confirmar. El rango corresponde a los cambios mínimo y máximo de los cinco modelos.}
+\label{tab:nodos50}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}rrrrrrrl@{}}
+\toprule
+Nodo & Hm0 (m) & Tpeak (s) & Viento & MWD ($^\circ$) & Dir. viento ($^\circ$) & $\Delta f$ (pp) & Rango (pp)\\
+\midrule
+28 & 2,898 & 13,629 & 10,395 & 216,916 & 185,776 & $+0{,}696$ & $+0{,}129$ a $+1{,}113$\\
+91 & 2,896 & 12,356 & 11,438 & 268,528 & 331,580 & $-1{,}256$ & $-1{,}632$ a $-0{,}614$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Ambos prototipos tienen un Hm0 de aproximadamente 2,90\,m. El nodo 28 presenta un período de pico más largo y ángulos de oleaje y viento distintos de los del nodo 91 (Cuadro~\ref{tab:nodos50}). El contraste muestra cómo cambia la frecuencia de dos combinaciones de oleaje y viento con alturas similares. Identificar estados como marejadas o distinguir mar de viento y mar de fondo requiere criterios físicos adicionales.

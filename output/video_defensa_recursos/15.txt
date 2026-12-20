@@ -1,0 +1,1 @@
+En síntesis, logré clasificar los 876 mil 551 registros en estados físicos interpretables y comprobar que End redistribuye más frecuencia que Mid en las 15 combinaciones evaluadas. Identifiqué estados con acuerdo de signo y variaciones estacionales claras, dejando una referencia histórica reproducible para comparar proyecciones futuras.

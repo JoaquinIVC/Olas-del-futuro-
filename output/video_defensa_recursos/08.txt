@@ -1,0 +1,1 @@
+La clave metodológica fue emplear una referencia histórica común. Entrené el mapa únicamente con los datos Historical de los cinco modelos y dejé fijos sus prototipos. Después asigné a ese mismo mapa los registros de Historical, Mid y End, asegurando comparar exactamente los mismos estados físicos en cada modelo y período.

@@ -1,0 +1,15 @@
+VALIDACIÓN DEL TAMAÑO DE MALLA SOM
+
+Registros evaluados: 876551
+Espacio de análisis: 8 componentes PCA
+
+Malla  Filas  Columnas  Nodos    Sigma       QE       TE  Nodos_ocupados  Nodos_vacios  Ocupacion_max_pct  Ocupacion_min_pct  Entropia_ocupacion
+  5x5      5         5     25 1.666667 1.583845 0.107930              25             0           5.870394           2.124121            0.988784
+  7x7      7         7     49 2.333333 1.505137 0.049562              49             0           4.704233           0.903655            0.987836
+10x10     10        10    100 3.333333 1.445573 0.032880             100             0           2.603956           0.080087            0.981391
+
+CRITERIOS:
+- QE menor = mejor representación de los datos.
+- TE menor = mejor preservación topológica.
+- Menos nodos vacíos = mejor utilización de la malla.
+- Entropía cercana a 1 = ocupación más distribuida.

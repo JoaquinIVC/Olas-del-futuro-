@@ -1,0 +1,39 @@
+{
+  "pregunta": "Sensibilidad a la inicialización con entrenamiento controlado",
+  "scores_pca_guardados_sha256": "bedfe0931cd1913f8ea2f79153857b4e0971c0f4738a5689cbd77b1796442c72",
+  "base_sha256": "512c1c818757948a4e881f28b8105948c66e0a613f8b0ec74671a339325e2c1d",
+  "n_registros": 876551,
+  "n_historical": 292195,
+  "dimensiones": 8,
+  "historicos_huella_pesos": [
+    {
+      "malla": "10x10",
+      "pesos_41_sha256": "d7f18d5e8bd2638a66ab9da0cee8d3f226e1a04372ff761481f9bb87238955e5"
+    },
+    {
+      "malla": "7x7",
+      "pesos_41_sha256": "de4d01d9adafba119e2325f8d092fd98e3ddb4aa2ff828ccde8ce11707cb6273"
+    },
+    {
+      "malla": "5x5",
+      "pesos_41_sha256": "b08cac7a7edf1d66f510a99be604026d8294286b3140b34313c3fa2473471efb"
+    }
+  ],
+  "entrenamiento": {
+    "random_seed": 42,
+    "training_epochs": 1,
+    "learning_rate": 0.5,
+    "neighborhood": "gaussian",
+    "sigma": "grid_size / 3",
+    "orden": "permutación fija del conjunto Historical"
+  },
+  "alternativa": "Muestreo sin reemplazo de filas Historical, índices de base cero.",
+  "semillas_alternativas": [
+    101,
+    202,
+    303
+  ],
+  "version_minisom": "2.3.6",
+  "script_sha256": "08dec4f9aae1aee86fe71c34eb44b5e7892f486d291a7849b55b9910e7b7afad",
+  "alcance": "Comparación descriptiva en el espacio PCA histórico fijo. Cada mapa es una referencia propia. No se equiparan identificadores de nodo."
+}

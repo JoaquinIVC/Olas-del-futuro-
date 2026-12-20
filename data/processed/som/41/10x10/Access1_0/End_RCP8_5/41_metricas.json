@@ -1,0 +1,12 @@
+{
+  "model": "Access1.0",
+  "scenario": "End RCP8.5",
+  "grid": "10x10",
+  "n_records": 58432,
+  "qe": 1.327194708065793,
+  "te": 0.03593921139101862,
+  "occupied_nodes": 100,
+  "max_occupation_pct": 3.6863362541073386,
+  "elapsed_seconds": 2.4934547999873757,
+  "weights_sha256": "0c458e977bb713a7c17ee35679c38c37110b8e9882b5fc95c2b3b00355827432"
+}

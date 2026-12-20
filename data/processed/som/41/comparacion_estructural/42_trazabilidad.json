@@ -1,0 +1,8 @@
+{
+  "script_sha256": "02ec1c79ad504880b03b25cc73d688851da44eaa1d98f8241dceb270c5aeaefd",
+  "scores_sha256": "bedfe0931cd1913f8ea2f79153857b4e0971c0f4738a5689cbd77b1796442c72",
+  "combinations": 30,
+  "pairs": 1740,
+  "comparison": "Hungarian one-to-one matching by Euclidean distance in fixed historical PCA space",
+  "caution": "Descriptive alignment only; map node IDs have no direct cross-map equivalence."
+}

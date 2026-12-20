@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+tmp/
+*.aux
+*.bbl
+*.bcf
+*.log
+*.lof
+*.lot
+*.out
+*.toc
+*.run.xml
+*.synctex.gz
+*.xdv
+/datos_consolidados.pkl
+/viento_offshore/
+
+# Archivos de gran tamaño restaurados desde Drive
+/data/processed/database oleaje viento valparaiso.csv
+/data/processed/database_oleaje_viento_valparaiso.csv
+/data/processed/som/18/18_asignacion_SOM_global.csv
+/data/processed/som/20/20_asignacion_SOM_todas_variables.csv
+/data/processed/som/23/23_asignacion_SOM_corregido.csv
+/data/processed/som/28/28_asignacion_SOM_PCA.csv
+/data/processed/som/30/30_asignacion_SOM_definitivo.csv
+/data/processed/som/31/31_periodos_continuos_SOM.csv
+/data/processed/som/41/41_scores_pca.npy
+/data/processed/valparaiso_hm0.parquet
+/data/processed/valparaiso_maestro.parquet

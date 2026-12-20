@@ -1,0 +1,9 @@
+SOM CORREGIDO - DIRECCIONES
+
+Registros utilizados: 876551
+Variables físicas: 9
+Dimensiones matemáticas: 12
+Malla: 7 x 7
+Nodos: 49
+Factor direccional: 0.7071067811865475
+Error de cuantización: 1.531950995324913
